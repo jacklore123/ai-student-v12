@@ -672,6 +672,27 @@ class TyploreStore:
             for row in rows
         ]
 
+    def list_state_transitions(self, student_id: str) -> List[Dict[str, Any]]:
+        """Decode immutable transitions for V12 cycle trace queries."""
+
+        rows = self.connection.execute(
+            "SELECT * FROM state_transitions WHERE student_id=? "
+            "ORDER BY timestamp, rowid",
+            (student_id,),
+        ).fetchall()
+        return [{
+            "transition_id": row["transition_id"],
+            "student_id": row["student_id"],
+            "trigger_event_id": row["trigger_event_id"],
+            "before_state": _load_json(row["before_state_json"]),
+            "after_state": _load_json(row["after_state_json"]),
+            "evidence": _load_json(row["evidence_json"]),
+            "update_method": row["update_method"],
+            "model_version": row["model_version"],
+            "confidence": row["confidence"],
+            "timestamp": row["timestamp"],
+        } for row in rows]
+
     def upsert_knowledge_point(
         self,
         knowledge_id: str,

@@ -233,7 +233,7 @@ class V12ClosedLoopTests(unittest.TestCase):
             row for row in self.store.list_learning_materials()
             if (row.get("metadata") or {}).get("v12_question_id")
         ]
-        self.assertEqual(len(rows), 10)
+        self.assertEqual(len(rows), 11)
         for knowledge_id in ("K2", "K3", "K4"):
             roles = {
                 row["metadata"]["v12_role"]
@@ -242,6 +242,8 @@ class V12ClosedLoopTests(unittest.TestCase):
             }
             self.assertIn("training", roles)
             self.assertIn("transfer", roles)
+            if knowledge_id == "K2":
+                self.assertIn("delayed", roles)
             self.assertTrue(
                 {"independent", "independent_pre", "independent_post"}.intersection(roles)
             )

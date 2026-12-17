@@ -21,7 +21,11 @@ def normalize_error_type(value: Any) -> Optional[str]:
     text = str(value or "").strip().lower()
     if not text:
         return None
-    if "concept" in text or "misconception" in text:
+    if (
+        "concept" in text
+        or "misconception" in text
+        or text == "velocity_acceleration_confusion"
+    ):
         return "concept"
     if "formula" in text or "equation" in text:
         return "formula"

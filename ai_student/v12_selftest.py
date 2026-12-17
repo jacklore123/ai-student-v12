@@ -6,6 +6,7 @@ import tempfile
 from pathlib import Path
 
 from ai_student.storage.database import TyploreStore
+from ai_student.v12.acceleration_engine import AccelerationLearningEngine
 from ai_student.v12.experiments import (
     run_correction_experiment,
     run_feedback_experiment,
@@ -36,12 +37,21 @@ def run_v12_selftest() -> tuple[bool, list[str]]:
                 assert transfer["new_question_not_same_id"]
                 assert transfer["new_scenario_not_same_prompt"]
                 assert transfer["transfer_outcome"] == "correct"
+                full = AccelerationLearningEngine(store).complete_workflow(
+                    "selftest-full"
+                )
+                assert full["outcomes"]["pretest"] == "incorrect"
+                assert full["outcomes"]["posttest"] == "correct"
+                assert full["outcomes"]["transfer"] == "correct"
+                assert full["outcomes"]["delayed"] == "correct"
+                assert full["complete_trace"]
                 lines.extend([
                     "[PASS] V12 公开题与学生求解器隔离",
                     "[PASS] V12 实验 A：反馈差异",
                     "[PASS] V12 实验 B：跨题错误纠正",
                     "[PASS] V12 实验 C：未见情境迁移",
                     "[PASS] V12 完整学习周期轨迹",
+                    "[PASS] V12 加速度多维状态、错误记忆与策略闭环",
                 ])
             finally:
                 store.close()

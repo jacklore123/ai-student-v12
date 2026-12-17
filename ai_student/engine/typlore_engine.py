@@ -69,6 +69,9 @@ class TyploreEngine:
             point = points.get(point_id)
             if point is not None:
                 return point_id, point["subject"], point["name"]
+            raise ValueError(
+                "unknown knowledge point id: " + point_id
+            )
         points = self.store.list_knowledge_points()
         if points:
             point = points[0]

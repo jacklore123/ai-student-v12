@@ -8,6 +8,7 @@ from ai_student.assessment import DeterministicGrader, Question
 
 from .bank import V12QuestionBank
 from .contracts import StudentAnswerDraft
+from .error_diagnosis import diagnose_answer
 
 
 class IndependentEvaluator:
@@ -45,6 +46,13 @@ class IndependentEvaluator:
         )
         result = self._grader.grade(question, student_answer.answer_text)
         value = result.to_dict()
+        diagnosis = diagnose_answer(
+            response=student_answer.answer_text,
+            expected_answer=spec.expected_answer,
+            rubric=spec.rubric,
+            grading_evidence=result.evidence,
+            outcome=result.outcome,
+        )
         value.update({
             "evaluation_method": "deterministic_rule",
             "evaluator_data_origin": "inferred",
@@ -52,5 +60,8 @@ class IndependentEvaluator:
             "student_answer_explanation": student_answer.explanation,
             "student_derivation_steps": list(student_answer.derivation_steps),
             "student_strategy": student_answer.strategy,
+            "diagnostic_error_type": diagnosis["error_type"],
+            "error_basis": diagnosis["basis"],
+            "recommended_correction_action": diagnosis["recommended_action"],
         })
         return value

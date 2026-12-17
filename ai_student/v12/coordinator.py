@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from dataclasses import replace
 from typing import Any, Dict, Optional
 from uuid import uuid4
 
@@ -202,6 +203,7 @@ class V12LearningCoordinator:
         solver: Optional[SimulatedStudentSolver] = None,
         strategy: str = "accurate",
         seed: int = 0,
+        submitted_at: Optional[str] = None,
     ) -> Dict[str, Any]:
         solver = solver or SimulatedStudentSolver()
         public = PublicQuestion.from_dict(task["public_question"])
@@ -211,4 +213,6 @@ class V12LearningCoordinator:
             strategy=strategy,
             seed=seed,
         )
+        if submitted_at:
+            draft = replace(draft, submitted_at=normalize_timestamp(submitted_at))
         return self.submit_answer(task["task_id"], draft)

@@ -17,6 +17,37 @@ CHAPTER_POINTS = {
 }
 
 
+def _dimension_weights(knowledge_id: str, role: str) -> Dict[str, float]:
+    if knowledge_id == "K2":
+        base = {
+            "concept_understanding": 1.0,
+            "formula_understanding": 0.2,
+            "reasoning": 0.5,
+            "application": 0.35,
+        }
+    elif knowledge_id == "K3":
+        base = {
+            "concept_understanding": 0.35,
+            "formula_understanding": 1.0,
+            "calculation": 0.7,
+            "reasoning": 0.6,
+        }
+    else:
+        base = {
+            "formula_understanding": 0.8,
+            "calculation": 1.0,
+            "application": 0.8,
+            "reasoning": 0.6,
+        }
+    if role == "transfer":
+        base["transfer"] = 1.0
+        base["application"] = max(0.8, base.get("application", 0.0))
+    if role == "delayed":
+        base["retention"] = 1.0
+        base["transfer"] = 0.5
+    return base
+
+
 def _mcq(
     question_id: str,
     knowledge_id: str,
@@ -54,7 +85,7 @@ BANK_QUESTIONS = [
             "D. 加速度方向一定与速度方向相同",
         ],
         "B",
-        {"A": "concept", "C": "concept", "D": "concept"},
+        {"A": "velocity_acceleration_confusion", "C": "concept_confusion", "D": "sign_error"},
         "acceleration_concept",
     ),
     _mcq(
@@ -69,7 +100,7 @@ BANK_QUESTIONS = [
             "D. 加速度方向与速度变化方向相反",
         ],
         "B",
-        {"A": "concept", "C": "formula", "D": "formula"},
+        {"A": "velocity_acceleration_confusion", "C": "formula_selection_error", "D": "sign_error"},
         "acceleration_concept",
         0.50,
     ),
@@ -85,7 +116,7 @@ BANK_QUESTIONS = [
             "D. 加速度只由物体速度决定",
         ],
         "B",
-        {"A": "concept", "C": "concept", "D": "concept"},
+        {"A": "velocity_acceleration_confusion", "C": "concept_confusion", "D": "concept_confusion"},
         "acceleration_concept",
         0.48,
     ),
@@ -101,9 +132,25 @@ BANK_QUESTIONS = [
             "D. 火箭运动的时间",
         ],
         "B",
-        {"A": "concept", "C": "concept", "D": "concept"},
+        {"A": "concept_confusion", "C": "concept_confusion", "D": "concept_confusion"},
         "acceleration_concept",
         0.62,
+    ),
+    _mcq(
+        "V12-K2-DELAYED",
+        "K2",
+        "delayed",
+        "电梯启动后，在相同时间内速度变化得越来越快。下列判断正确的是？",
+        [
+            "A. 电梯速度越大，加速度一定越小",
+            "B. 加速度描述速度变化的快慢",
+            "C. 电梯位移越大，加速度一定为零",
+            "D. 加速度方向一定与速度方向相反",
+        ],
+        "B",
+        {"A": "velocity_acceleration_confusion", "C": "concept_confusion", "D": "sign_error"},
+        "acceleration_concept",
+        0.58,
     ),
     _mcq(
         "V12-K3-TRAIN",
@@ -231,6 +278,9 @@ class V12QuestionBank:
                 rubric={
                     "expected_answer": item["answer"],
                     "distractor_errors": dict(item["distractors"]),
+                    "dimension_weights": _dimension_weights(
+                        item["knowledge_id"], item["role"]
+                    ),
                 },
                 answer=item["answer"],
                 source_id=source_id,

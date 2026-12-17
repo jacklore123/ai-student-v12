@@ -125,6 +125,8 @@ class SimulatedStudentSolver:
                 "速度变化越快",
                 "每秒速度约增加",
                 "速度变化率",
+                "速度变化的快慢",
+                "加速度",
             )
             option = self._first_option(question.options, phrases)
             return (

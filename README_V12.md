@@ -69,3 +69,4 @@ ai_student/v12/
 - [V12 与 V11 架构差异](docs/V12_ARCHITECTURE_DIFF.md)
 - [V12 测试报告](docs/V12_TEST_REPORT.md)
 - [V12 三项实验报告](docs/V12_EXPERIMENT_REPORT.md)
+- [V12.1 模型学生与重复性报告](docs/V12_1_MODEL_AND_REPEAT_REPORT.md)

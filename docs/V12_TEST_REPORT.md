@@ -4,11 +4,11 @@
 
 ```text
 python -X utf8 -m unittest discover -s tests
-Ran 108 tests
+Ran 114 tests
 OK
 ```
 
-V11 原有 95 项继续通过，V12 新增 13 项全部通过。
+V11 原有 95 项继续通过；V12 原有 13 项与后续 6 项模型/重复性测试全部通过。
 
 ## 2. V12 测试覆盖
 
@@ -36,6 +36,9 @@ python ai学生V12.py --version                           → AI学生 V12.0.0
 python ai学生V12.py --selftest-v12                      → 5 项 PASS
 python ai学生V12.py --smoke                             → 退出码 0
 ```
+
+V12.1 模型与重复性增补详见
+[V12.1 模型与重复性报告](V12_1_MODEL_AND_REPEAT_REPORT.md)。
 
 ## 4. 数据安全
 

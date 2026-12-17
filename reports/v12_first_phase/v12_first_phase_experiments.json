@@ -28,7 +28,7 @@
           }
         },
         "student_answer": {
-          "submission_id": "d4203fac2fb34488990a6b8ecee7f36f",
+          "submission_id": "665533f9ea264aeeb38a8e0ed3326e1c",
           "question_id": "V12-K2-IND-PRE",
           "student_id": "release-a-a",
           "answer_text": "B",
@@ -41,7 +41,11 @@
           "strategy": "accurate",
           "confidence": 0.82,
           "data_origin": "simulated",
-          "submitted_at": "2026-12-17T13:00:01.391Z"
+          "generation_source": "program_simulated",
+          "model_version": null,
+          "model_provider": null,
+          "prompt_hash": null,
+          "submitted_at": "2026-12-17T13:08:57.712Z"
         },
         "evaluation": {
           "score": 1.0,
@@ -51,7 +55,7 @@
           "error_type": null,
           "evidence": {
             "question_id": "V12-K2-IND-PRE",
-            "material_id": "mat-40c6afd385b45b57ce4c463a",
+            "material_id": "mat-28c06775c7ff9e1c360dbff3",
             "question_type": "single_choice",
             "rule": "exact_choice",
             "response": "B",
@@ -62,7 +66,7 @@
           "grader_version": "typlore-deterministic-grader/1",
           "evaluation_method": "deterministic_rule",
           "evaluator_data_origin": "inferred",
-          "submission_id": "d4203fac2fb34488990a6b8ecee7f36f",
+          "submission_id": "665533f9ea264aeeb38a8e0ed3326e1c",
           "student_answer_explanation": "依据“B. 每秒速度约增加 3 m/s”作答。加速度表示速度变化快慢，是速度对时间的变化率。",
           "student_derivation_steps": [
             "识别题干讨论的是速度变化的快慢",
@@ -99,12 +103,12 @@
           "expected_effect": "提升薄弱知识掌握和迁移",
           "evaluation": "同知识点变式练习",
           "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-          "action_id": "813e34ea24d4474489cf0947d1840a03",
+          "action_id": "cc2acb9e604644208507e085230d831a",
           "estimated_duration": 25
         },
         "cycle": {
-          "cycle_id": "905582c93b6d4ad5b60f7588fc089608",
-          "task_id": "5125cae5a5464083ae7de0343261cd87",
+          "cycle_id": "f0e7f673b87b4921a5b7442b920b6509",
+          "task_id": "1684b6342a7c4e2a8d342e678c8d8e25",
           "student_id": "release-a-a",
           "knowledge_id": "K2",
           "role": "independent_pre",
@@ -132,7 +136,7 @@
             }
           },
           "action": {
-            "action_id": "e5b6d25b43f04f7db21ff5311a6ee23c",
+            "action_id": "97da5054bb0744c98669a3345fae1361",
             "action_type": "assessment",
             "difficulty": 0.5,
             "duration_minutes": 10,
@@ -146,7 +150,7 @@
             "update_basis": ""
           },
           "student_answer": {
-            "submission_id": "d4203fac2fb34488990a6b8ecee7f36f",
+            "submission_id": "665533f9ea264aeeb38a8e0ed3326e1c",
             "question_id": "V12-K2-IND-PRE",
             "student_id": "release-a-a",
             "answer_text": "B",
@@ -159,7 +163,11 @@
             "strategy": "accurate",
             "confidence": 0.82,
             "data_origin": "simulated",
-            "submitted_at": "2026-12-17T13:00:01.391Z"
+            "generation_source": "program_simulated",
+            "model_version": null,
+            "model_provider": null,
+            "prompt_hash": null,
+            "submitted_at": "2026-12-17T13:08:57.712Z"
           },
           "evaluation": {
             "score": 1.0,
@@ -169,7 +177,7 @@
             "error_type": null,
             "evidence": {
               "question_id": "V12-K2-IND-PRE",
-              "material_id": "mat-40c6afd385b45b57ce4c463a",
+              "material_id": "mat-28c06775c7ff9e1c360dbff3",
               "question_type": "single_choice",
               "rule": "exact_choice",
               "response": "B",
@@ -180,7 +188,7 @@
             "grader_version": "typlore-deterministic-grader/1",
             "evaluation_method": "deterministic_rule",
             "evaluator_data_origin": "inferred",
-            "submission_id": "d4203fac2fb34488990a6b8ecee7f36f",
+            "submission_id": "665533f9ea264aeeb38a8e0ed3326e1c",
             "student_answer_explanation": "依据“B. 每秒速度约增加 3 m/s”作答。加速度表示速度变化快慢，是速度对时间的变化率。",
             "student_derivation_steps": [
               "识别题干讨论的是速度变化的快慢",
@@ -189,10 +197,10 @@
             ],
             "student_strategy": "accurate"
           },
-          "event_id": "5bc18a9d32ea458496dd94a28d4ec94a",
-          "assessment_id": "b56ddc691afa44229cf08c3d1fb785cd",
-          "transition_id": "86cf5537b66c49dd9657b4443219f49e",
-          "snapshot_id": "d3e15831e5f144c7b23ef39db4404475",
+          "event_id": "97a6aae2930848d28533ab4fce4076e3",
+          "assessment_id": "cf650cd94f9e40cdbc1b810e9eb2a247",
+          "transition_id": "e2c757bea4c84aff9609e461ee65a985",
+          "snapshot_id": "2a6a49d0b46e4ebc89c61489f0724c0a",
           "before_state": {
             "student_id": "release-a-a",
             "age": 6.0,
@@ -429,7 +437,7 @@
               "known_blockers": [],
               "learning_strategy_history": []
             },
-            "updated_at": "2026-12-17T13:00:01.391Z",
+            "updated_at": "2026-12-17T13:08:57.712Z",
             "data_origin": "simulated",
             "schema_version": "typlore.student_state/1",
             "current_day": 0,
@@ -454,21 +462,25 @@
             "expected_effect": "提升薄弱知识掌握和迁移",
             "evaluation": "同知识点变式练习",
             "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-            "action_id": "813e34ea24d4474489cf0947d1840a03",
+            "action_id": "cc2acb9e604644208507e085230d831a",
             "estimated_duration": 25
           },
-          "next_decision_id": "fb7b1670518a41e9a1d33fd55acce3d3",
+          "next_decision_id": "07f44c7533a841edb9c8c2a1ee6cc5ad",
           "data_origins": {
             "student_answer": "simulated",
-            "student_solver": "simulated",
+            "student_solver": "program_simulated",
+            "model_version": null,
+            "prompt_hash": null,
             "evaluator": "inferred_rule",
             "assessment_record": "simulated"
           },
-          "timestamp": "2026-12-17T13:00:01.391Z"
+          "timestamp": "2026-12-17T13:08:57.712Z"
         },
         "data_origins": {
           "student_answer": "simulated",
-          "student_solver": "simulated",
+          "student_solver": "program_simulated",
+          "model_version": null,
+          "prompt_hash": null,
           "evaluator": "inferred_rule",
           "assessment_record": "simulated"
         }
@@ -496,7 +508,7 @@
           }
         },
         "student_answer": {
-          "submission_id": "44be178b16c64b3d95c742dbf0785703",
+          "submission_id": "0830823c31504c1b979fd3d3545ebf4e",
           "question_id": "V12-K2-IND-PRE",
           "student_id": "release-a-b",
           "answer_text": "A",
@@ -509,7 +521,11 @@
           "strategy": "concept_misconception",
           "confidence": 0.48,
           "data_origin": "simulated",
-          "submitted_at": "2026-12-17T13:00:01.404Z"
+          "generation_source": "program_simulated",
+          "model_version": null,
+          "model_provider": null,
+          "prompt_hash": null,
+          "submitted_at": "2026-12-17T13:08:57.726Z"
         },
         "evaluation": {
           "score": 0.0,
@@ -519,7 +535,7 @@
           "error_type": "concept",
           "evidence": {
             "question_id": "V12-K2-IND-PRE",
-            "material_id": "mat-40c6afd385b45b57ce4c463a",
+            "material_id": "mat-28c06775c7ff9e1c360dbff3",
             "question_type": "single_choice",
             "rule": "exact_choice",
             "response": "A",
@@ -530,7 +546,7 @@
           "grader_version": "typlore-deterministic-grader/1",
           "evaluation_method": "deterministic_rule",
           "evaluator_data_origin": "inferred",
-          "submission_id": "44be178b16c64b3d95c742dbf0785703",
+          "submission_id": "0830823c31504c1b979fd3d3545ebf4e",
           "student_answer_explanation": "依据“A. 汽车的速度一直很大”作答。未能形成正确关系式，按第一直觉选择。",
           "student_derivation_steps": [
             "读取公开题干",
@@ -567,12 +583,12 @@
           "expected_effect": "提升薄弱知识掌握和迁移",
           "evaluation": "同知识点变式练习",
           "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-          "action_id": "6416e9d635b44dd3bb19da622fac714e",
+          "action_id": "4edf441f04b3428aada39b94c51514a1",
           "estimated_duration": 15
         },
         "cycle": {
-          "cycle_id": "0bb0a85ac5e94b778a6a1293e84a9bac",
-          "task_id": "539529acc77d474082f6106af3343a0a",
+          "cycle_id": "e66d365e644f4ad495db4214c4f351a6",
+          "task_id": "5b4c8052c41a499c894164699ff31e95",
           "student_id": "release-a-b",
           "knowledge_id": "K2",
           "role": "independent_pre",
@@ -600,7 +616,7 @@
             }
           },
           "action": {
-            "action_id": "2c4788a446b24be2bf8937e5edc42a12",
+            "action_id": "08211f9bafe048369cad1dce64b6db58",
             "action_type": "assessment",
             "difficulty": 0.5,
             "duration_minutes": 10,
@@ -614,7 +630,7 @@
             "update_basis": ""
           },
           "student_answer": {
-            "submission_id": "44be178b16c64b3d95c742dbf0785703",
+            "submission_id": "0830823c31504c1b979fd3d3545ebf4e",
             "question_id": "V12-K2-IND-PRE",
             "student_id": "release-a-b",
             "answer_text": "A",
@@ -627,7 +643,11 @@
             "strategy": "concept_misconception",
             "confidence": 0.48,
             "data_origin": "simulated",
-            "submitted_at": "2026-12-17T13:00:01.404Z"
+            "generation_source": "program_simulated",
+            "model_version": null,
+            "model_provider": null,
+            "prompt_hash": null,
+            "submitted_at": "2026-12-17T13:08:57.726Z"
           },
           "evaluation": {
             "score": 0.0,
@@ -637,7 +657,7 @@
             "error_type": "concept",
             "evidence": {
               "question_id": "V12-K2-IND-PRE",
-              "material_id": "mat-40c6afd385b45b57ce4c463a",
+              "material_id": "mat-28c06775c7ff9e1c360dbff3",
               "question_type": "single_choice",
               "rule": "exact_choice",
               "response": "A",
@@ -648,7 +668,7 @@
             "grader_version": "typlore-deterministic-grader/1",
             "evaluation_method": "deterministic_rule",
             "evaluator_data_origin": "inferred",
-            "submission_id": "44be178b16c64b3d95c742dbf0785703",
+            "submission_id": "0830823c31504c1b979fd3d3545ebf4e",
             "student_answer_explanation": "依据“A. 汽车的速度一直很大”作答。未能形成正确关系式，按第一直觉选择。",
             "student_derivation_steps": [
               "读取公开题干",
@@ -657,10 +677,10 @@
             ],
             "student_strategy": "concept_misconception"
           },
-          "event_id": "e5464972d8b64e5b8d28d387134e1196",
-          "assessment_id": "9963d35870314d1abfa6ad14afa5736b",
-          "transition_id": "30a0ace9b0f5402da2cc0e91a199361a",
-          "snapshot_id": "96f2c55832c8481f82dab1c912749310",
+          "event_id": "451b537b75df43bb90f87bd6dcad1fdf",
+          "assessment_id": "3c720d04df3a447cbc7bfe506169c7c3",
+          "transition_id": "35baf6cefd854179aef616e8f762aadf",
+          "snapshot_id": "2c257bb177294eb8a505b946a1b540e3",
           "before_state": {
             "student_id": "release-a-b",
             "age": 6.0,
@@ -897,7 +917,7 @@
               "known_blockers": [],
               "learning_strategy_history": []
             },
-            "updated_at": "2026-12-17T13:00:01.404Z",
+            "updated_at": "2026-12-17T13:08:57.726Z",
             "data_origin": "simulated",
             "schema_version": "typlore.student_state/1",
             "current_day": 0,
@@ -922,21 +942,25 @@
             "expected_effect": "提升薄弱知识掌握和迁移",
             "evaluation": "同知识点变式练习",
             "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-            "action_id": "6416e9d635b44dd3bb19da622fac714e",
+            "action_id": "4edf441f04b3428aada39b94c51514a1",
             "estimated_duration": 15
           },
-          "next_decision_id": "fcd3e82c6fff4ce9ad687164e0eff36f",
+          "next_decision_id": "69075137b1654f0aae54676ffe409a51",
           "data_origins": {
             "student_answer": "simulated",
-            "student_solver": "simulated",
+            "student_solver": "program_simulated",
+            "model_version": null,
+            "prompt_hash": null,
             "evaluator": "inferred_rule",
             "assessment_record": "simulated"
           },
-          "timestamp": "2026-12-17T13:00:01.404Z"
+          "timestamp": "2026-12-17T13:08:57.726Z"
         },
         "data_origins": {
           "student_answer": "simulated",
-          "student_solver": "simulated",
+          "student_solver": "program_simulated",
+          "model_version": null,
+          "prompt_hash": null,
           "evaluator": "inferred_rule",
           "assessment_record": "simulated"
         }
@@ -959,8 +983,8 @@
     "student_id": "release-b-corrected",
     "data_origin": "simulated",
     "pre_test": {
-      "cycle_id": "2a3d44989c3644219fccb93773e52a85",
-      "task_id": "b7e72aec3c274946bf55f3184a0255f6",
+      "cycle_id": "76d7968f97bf4c80a496aa3a7c4954a4",
+      "task_id": "de2803f4430d438c8314c4eb9d5037a5",
       "student_id": "release-b-corrected",
       "knowledge_id": "K2",
       "role": "independent_pre",
@@ -988,7 +1012,7 @@
         }
       },
       "action": {
-        "action_id": "2588606343144fb4847ae7e3b091bfb6",
+        "action_id": "65bc0b7aa29b412caaa1c0f77bffaad5",
         "action_type": "assessment",
         "difficulty": 0.5,
         "duration_minutes": 10,
@@ -1002,7 +1026,7 @@
         "update_basis": ""
       },
       "student_answer": {
-        "submission_id": "c7c451eee26647c6ae2479cb94e1b345",
+        "submission_id": "28b7ce66af4244db8df7b9b29e606843",
         "question_id": "V12-K2-IND-PRE",
         "student_id": "release-b-corrected",
         "answer_text": "A",
@@ -1015,7 +1039,11 @@
         "strategy": "concept_misconception",
         "confidence": 0.48,
         "data_origin": "simulated",
-        "submitted_at": "2026-12-17T13:00:01.426Z"
+        "generation_source": "program_simulated",
+        "model_version": null,
+        "model_provider": null,
+        "prompt_hash": null,
+        "submitted_at": "2026-12-17T13:08:57.741Z"
       },
       "evaluation": {
         "score": 0.0,
@@ -1025,7 +1053,7 @@
         "error_type": "concept",
         "evidence": {
           "question_id": "V12-K2-IND-PRE",
-          "material_id": "mat-40c6afd385b45b57ce4c463a",
+          "material_id": "mat-28c06775c7ff9e1c360dbff3",
           "question_type": "single_choice",
           "rule": "exact_choice",
           "response": "A",
@@ -1036,7 +1064,7 @@
         "grader_version": "typlore-deterministic-grader/1",
         "evaluation_method": "deterministic_rule",
         "evaluator_data_origin": "inferred",
-        "submission_id": "c7c451eee26647c6ae2479cb94e1b345",
+        "submission_id": "28b7ce66af4244db8df7b9b29e606843",
         "student_answer_explanation": "依据“A. 汽车的速度一直很大”作答。未能形成正确关系式，按第一直觉选择。",
         "student_derivation_steps": [
           "读取公开题干",
@@ -1045,10 +1073,10 @@
         ],
         "student_strategy": "concept_misconception"
       },
-      "event_id": "196f08e67fd448dd964f4ef9b73ac4bb",
-      "assessment_id": "986d4c7bcc2c40af8b4593b500d0361c",
-      "transition_id": "dffe3d622ddd481782f57d66cc940c61",
-      "snapshot_id": "4678563b94f34f309b750b14f2d7e9a7",
+      "event_id": "e35fc26e8bd94d40ac78f200299c7788",
+      "assessment_id": "07765ee6852d48a8a13333b0aea0b5c1",
+      "transition_id": "3db42c63d96745278ef623f3e11ac849",
+      "snapshot_id": "dc60dac70bae4889824e4bc4f0574711",
       "before_state": {
         "student_id": "release-b-corrected",
         "age": 6.0,
@@ -1285,7 +1313,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.426Z",
+        "updated_at": "2026-12-17T13:08:57.741Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 0,
@@ -1310,21 +1338,23 @@
         "expected_effect": "提升薄弱知识掌握和迁移",
         "evaluation": "同知识点变式练习",
         "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-        "action_id": "7af7496234af437f9b3c63fa0572e4f7",
+        "action_id": "9c40f3a3b8834591b6df0fbf8b061e7f",
         "estimated_duration": 15
       },
-      "next_decision_id": "2e8779f990c048bdaa35cfaace5fd846",
+      "next_decision_id": "a9c196b9deed40a0bc563ab13739f6eb",
       "data_origins": {
         "student_answer": "simulated",
-        "student_solver": "simulated",
+        "student_solver": "program_simulated",
+        "model_version": null,
+        "prompt_hash": null,
         "evaluator": "inferred_rule",
         "assessment_record": "simulated"
       },
-      "timestamp": "2026-12-17T13:00:01.426Z"
+      "timestamp": "2026-12-17T13:08:57.741Z"
     },
     "targeted_learning": {
-      "cycle_id": "ddbd6c7af41c426188832299c3f0b553",
-      "task_id": "e996280daa2d456c9a6130a15a65babc",
+      "cycle_id": "b40a38e7911941feace34da5f6fb7473",
+      "task_id": "b15649e177fa4acf9a2bcdc5cf28531f",
       "student_id": "release-b-corrected",
       "knowledge_id": "K2",
       "role": "training",
@@ -1352,7 +1382,7 @@
         }
       },
       "action": {
-        "action_id": "5a45267c58d3438db51629b6165960e2",
+        "action_id": "21ea3b8a095446cc82d5216c031e94eb",
         "action_type": "practice",
         "difficulty": 0.45,
         "duration_minutes": 15,
@@ -1366,7 +1396,7 @@
         "update_basis": ""
       },
       "student_answer": {
-        "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8",
+        "submission_id": "80783a1a9fd046f39209e37b69f24069",
         "question_id": "V12-K2-TRAIN",
         "student_id": "release-b-corrected",
         "answer_text": "B",
@@ -1379,7 +1409,11 @@
         "strategy": "accurate",
         "confidence": 0.82,
         "data_origin": "simulated",
-        "submitted_at": "2026-12-17T13:00:01.434Z"
+        "generation_source": "program_simulated",
+        "model_version": null,
+        "model_provider": null,
+        "prompt_hash": null,
+        "submitted_at": "2026-12-17T13:08:57.763Z"
       },
       "evaluation": {
         "score": 1.0,
@@ -1389,7 +1423,7 @@
         "error_type": null,
         "evidence": {
           "question_id": "V12-K2-TRAIN",
-          "material_id": "mat-1755aa06ecab1bf9c4c5a8bb",
+          "material_id": "mat-9a1c98b5e423d2cbef557c01",
           "question_type": "single_choice",
           "rule": "exact_choice",
           "response": "B",
@@ -1400,7 +1434,7 @@
         "grader_version": "typlore-deterministic-grader/1",
         "evaluation_method": "deterministic_rule",
         "evaluator_data_origin": "inferred",
-        "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8",
+        "submission_id": "80783a1a9fd046f39209e37b69f24069",
         "student_answer_explanation": "依据“B. 速度变化越快，加速度越大”作答。加速度表示速度变化快慢，是速度对时间的变化率。",
         "student_derivation_steps": [
           "识别题干讨论的是速度变化的快慢",
@@ -1409,10 +1443,10 @@
         ],
         "student_strategy": "accurate"
       },
-      "event_id": "27ba7b868d154882b74915833d720503",
-      "assessment_id": "eaada49e3710403bab8c69f2a119f7f2",
-      "transition_id": "3aedc611afc94247bb931d2aaf0e9bbd",
-      "snapshot_id": "c8256723c9c94c5e968c96b585a67722",
+      "event_id": "073cb0e3305b49c4b04ebc4e5209cb3e",
+      "assessment_id": "7e6e1c74ebf149c592112a9fd799ab33",
+      "transition_id": "a62681179cdb44dbaaf9fb52fc564b5c",
+      "snapshot_id": "91675e6f0c314497b3f7a91629d6807c",
       "before_state": {
         "student_id": "release-b-corrected",
         "age": 6.0,
@@ -1524,7 +1558,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.426Z",
+        "updated_at": "2026-12-17T13:08:57.741Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 0,
@@ -1568,7 +1602,7 @@
             "forgetting_level": 0.0,
             "confidence": 0.368,
             "source": "simulated",
-            "timestamp": "2026-12-17T13:00:01.434Z",
+            "timestamp": "2026-12-17T13:08:57.763Z",
             "algorithm_version": "typlore.unknown/1"
           },
           "K3": {
@@ -1634,7 +1668,7 @@
           "motivation": 0.64,
           "confusion": 0.21999999999999997,
           "source": "simulated",
-          "timestamp": "2026-12-17T13:00:01.434Z",
+          "timestamp": "2026-12-17T13:08:57.763Z",
           "algorithm_version": "typlore-state-engine/6.1"
         },
         "learning_state": {
@@ -1649,7 +1683,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.434Z",
+        "updated_at": "2026-12-17T13:08:57.763Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 1,
@@ -1674,21 +1708,23 @@
         "expected_effect": "提升薄弱知识掌握和迁移",
         "evaluation": "同知识点变式练习",
         "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-        "action_id": "a73df6e3367d42f1946191b3155f343d",
+        "action_id": "ebb0938a799a4cc08f1c28dceb064555",
         "estimated_duration": 25
       },
-      "next_decision_id": "86b32dbb3f774e40b32eb57cd9dc5fe9",
+      "next_decision_id": "d826d88d105b4c43a376d46694fb3a3d",
       "data_origins": {
         "student_answer": "simulated",
-        "student_solver": "simulated",
+        "student_solver": "program_simulated",
+        "model_version": null,
+        "prompt_hash": null,
         "evaluator": "inferred_rule",
         "assessment_record": "simulated"
       },
-      "timestamp": "2026-12-17T13:00:01.434Z"
+      "timestamp": "2026-12-17T13:08:57.763Z"
     },
     "post_test_new_question": {
-      "cycle_id": "a53d8e0d0d4d4010a71f293d2cb9e959",
-      "task_id": "31079396f0224a62b5ae265da4043378",
+      "cycle_id": "58549016e3de47aaab67931771da2543",
+      "task_id": "779522aca54a40a887ced327cd5dac9e",
       "student_id": "release-b-corrected",
       "knowledge_id": "K2",
       "role": "independent_post",
@@ -1716,7 +1752,7 @@
         }
       },
       "action": {
-        "action_id": "bf96914f508f41ef87a7fc2b065314ca",
+        "action_id": "8ae7c8cf08e347cb9fff624874d43020",
         "action_type": "assessment",
         "difficulty": 0.48,
         "duration_minutes": 10,
@@ -1730,7 +1766,7 @@
         "update_basis": ""
       },
       "student_answer": {
-        "submission_id": "0d53082e8cb947a4be05351910752724",
+        "submission_id": "dfbae5622cde4bc7a33bf2223b874747",
         "question_id": "V12-K2-IND-POST",
         "student_id": "release-b-corrected",
         "answer_text": "B",
@@ -1743,7 +1779,11 @@
         "strategy": "accurate",
         "confidence": 0.82,
         "data_origin": "simulated",
-        "submitted_at": "2026-12-17T13:00:01.441Z"
+        "generation_source": "program_simulated",
+        "model_version": null,
+        "model_provider": null,
+        "prompt_hash": null,
+        "submitted_at": "2026-12-17T13:08:57.773Z"
       },
       "evaluation": {
         "score": 1.0,
@@ -1753,7 +1793,7 @@
         "error_type": null,
         "evidence": {
           "question_id": "V12-K2-IND-POST",
-          "material_id": "mat-5dec6de39b594af28e523555",
+          "material_id": "mat-dc49f11736f9a294f83da48f",
           "question_type": "single_choice",
           "rule": "exact_choice",
           "response": "B",
@@ -1764,7 +1804,7 @@
         "grader_version": "typlore-deterministic-grader/1",
         "evaluation_method": "deterministic_rule",
         "evaluator_data_origin": "inferred",
-        "submission_id": "0d53082e8cb947a4be05351910752724",
+        "submission_id": "dfbae5622cde4bc7a33bf2223b874747",
         "student_answer_explanation": "依据“B. 列车速度变化越快，加速度越大”作答。加速度表示速度变化快慢，是速度对时间的变化率。",
         "student_derivation_steps": [
           "识别题干讨论的是速度变化的快慢",
@@ -1773,10 +1813,10 @@
         ],
         "student_strategy": "accurate"
       },
-      "event_id": "3b867f1e31e24dfebdeb45dd0fb9e1c2",
-      "assessment_id": "ce2d9b8c7c804ba78b95767a20c33158",
-      "transition_id": "3e72cdc77c1e47a289bdad19967290e1",
-      "snapshot_id": "5a5bce6540d1404aafe5cab388092f65",
+      "event_id": "dedbfff8ac264bebab16f780e161dfe8",
+      "assessment_id": "7606462007364d64a84887626edae378",
+      "transition_id": "659d4695320a4cf5861c0847498879fa",
+      "snapshot_id": "f84bec4be86e46c48362fb9a681639e0",
       "before_state": {
         "student_id": "release-b-corrected",
         "age": 6.0,
@@ -1807,7 +1847,7 @@
             "forgetting_level": 0.0,
             "confidence": 0.368,
             "source": "simulated",
-            "timestamp": "2026-12-17T13:00:01.434Z",
+            "timestamp": "2026-12-17T13:08:57.763Z",
             "algorithm_version": "typlore.unknown/1"
           },
           "K3": {
@@ -1873,7 +1913,7 @@
           "motivation": 0.64,
           "confusion": 0.21999999999999997,
           "source": "simulated",
-          "timestamp": "2026-12-17T13:00:01.434Z",
+          "timestamp": "2026-12-17T13:08:57.763Z",
           "algorithm_version": "typlore-state-engine/6.1"
         },
         "learning_state": {
@@ -1888,7 +1928,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.434Z",
+        "updated_at": "2026-12-17T13:08:57.763Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 1,
@@ -1932,7 +1972,7 @@
             "forgetting_level": 0.0,
             "confidence": 0.368,
             "source": "simulated",
-            "timestamp": "2026-12-17T13:00:01.434Z",
+            "timestamp": "2026-12-17T13:08:57.763Z",
             "algorithm_version": "typlore.unknown/1"
           },
           "K3": {
@@ -1998,7 +2038,7 @@
           "motivation": 0.64,
           "confusion": 0.21999999999999997,
           "source": "simulated",
-          "timestamp": "2026-12-17T13:00:01.434Z",
+          "timestamp": "2026-12-17T13:08:57.763Z",
           "algorithm_version": "typlore-state-engine/6.1"
         },
         "learning_state": {
@@ -2013,7 +2053,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.441Z",
+        "updated_at": "2026-12-17T13:08:57.773Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 1,
@@ -2038,17 +2078,19 @@
         "expected_effect": "提升薄弱知识掌握和迁移",
         "evaluation": "同知识点变式练习",
         "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-        "action_id": "b445031cf9fd4b388f9e5dbc11e8ee2c",
+        "action_id": "2c6869e78b444336a21754d7febce214",
         "estimated_duration": 25
       },
-      "next_decision_id": "9ba39b9bcd8444bfb323ffa4e03491c5",
+      "next_decision_id": "ffe6bd9cd44a4d0c86057cc6ee26c594",
       "data_origins": {
         "student_answer": "simulated",
-        "student_solver": "simulated",
+        "student_solver": "program_simulated",
+        "model_version": null,
+        "prompt_hash": null,
         "evaluator": "inferred_rule",
         "assessment_record": "simulated"
       },
-      "timestamp": "2026-12-17T13:00:01.441Z"
+      "timestamp": "2026-12-17T13:08:57.773Z"
     },
     "different_question_ids": true,
     "mastery": {
@@ -2063,7 +2105,7 @@
       "all_cycles_complete": true,
       "cycles": [
         {
-          "cycle_id": "2a3d44989c3644219fccb93773e52a85",
+          "cycle_id": "76d7968f97bf4c80a496aa3a7c4954a4",
           "student_answer": {
             "answer_text": "A",
             "confidence": 0.48,
@@ -2074,11 +2116,15 @@
               "提交等待独立评估"
             ],
             "explanation": "依据“A. 汽车的速度一直很大”作答。未能形成正确关系式，按第一直觉选择。",
+            "generation_source": "program_simulated",
+            "model_provider": null,
+            "model_version": null,
+            "prompt_hash": null,
             "question_id": "V12-K2-IND-PRE",
             "strategy": "concept_misconception",
             "student_id": "release-b-corrected",
-            "submission_id": "c7c451eee26647c6ae2479cb94e1b345",
-            "submitted_at": "2026-12-17T13:00:01.426Z"
+            "submission_id": "28b7ce66af4244db8df7b9b29e606843",
+            "submitted_at": "2026-12-17T13:08:57.741Z"
           },
           "evaluation": {
             "confidence": 0.99,
@@ -2087,7 +2133,7 @@
             "evaluator_data_origin": "inferred",
             "evidence": {
               "expected_answer": "B",
-              "material_id": "mat-40c6afd385b45b57ce4c463a",
+              "material_id": "mat-28c06775c7ff9e1c360dbff3",
               "normalized_score": 0.0,
               "question_id": "V12-K2-IND-PRE",
               "question_type": "single_choice",
@@ -2106,14 +2152,14 @@
               "提交等待独立评估"
             ],
             "student_strategy": "concept_misconception",
-            "submission_id": "c7c451eee26647c6ae2479cb94e1b345"
+            "submission_id": "28b7ce66af4244db8df7b9b29e606843"
           },
           "event": {
-            "event_id": "196f08e67fd448dd964f4ef9b73ac4bb",
+            "event_id": "e35fc26e8bd94d40ac78f200299c7788",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.426Z",
+            "timestamp": "2026-12-17T13:08:57.741Z",
             "day_index": 0,
-            "session_id": "typlore-v11-b26112a1",
+            "session_id": "typlore-v11-2d43dd29",
             "event_type": "assessment",
             "subject": "物理",
             "knowledge_id": "K2",
@@ -2131,7 +2177,7 @@
               "assessment_only": true,
               "evidence": {
                 "action": {
-                  "action_id": "2588606343144fb4847ae7e3b091bfb6",
+                  "action_id": "65bc0b7aa29b412caaa1c0f77bffaad5",
                   "action_type": "assessment",
                   "difficulty": 0.5,
                   "duration_minutes": 10,
@@ -2157,7 +2203,7 @@
                   "evaluator_data_origin": "inferred",
                   "evidence": {
                     "expected_answer": "B",
-                    "material_id": "mat-40c6afd385b45b57ce4c463a",
+                    "material_id": "mat-28c06775c7ff9e1c360dbff3",
                     "normalized_score": 0.0,
                     "question_id": "V12-K2-IND-PRE",
                     "question_type": "single_choice",
@@ -2176,10 +2222,10 @@
                     "提交等待独立评估"
                   ],
                   "student_strategy": "concept_misconception",
-                  "submission_id": "c7c451eee26647c6ae2479cb94e1b345"
+                  "submission_id": "28b7ce66af4244db8df7b9b29e606843"
                 },
                 "strategy": "v12-coordinator",
-                "submission_id": "c7c451eee26647c6ae2479cb94e1b345",
+                "submission_id": "28b7ce66af4244db8df7b9b29e606843",
                 "transfer": 0.0,
                 "understanding": 0.0
               },
@@ -2188,24 +2234,24 @@
             "evidence_source": "typlore_engine.v11",
             "data_origin": "simulated",
             "schema_version": "typlore.learning_event/1",
-            "recorded_at": "2026-12-17T13:00:01.426Z",
+            "recorded_at": "2026-12-17T13:08:57.741Z",
             "start_time": null,
             "end_time": null,
             "duration_seconds": 600.0,
             "data_source": "v10.engine"
           },
           "assessment": {
-            "assessment_id": "986d4c7bcc2c40af8b4593b500d0361c",
+            "assessment_id": "07765ee6852d48a8a13333b0aea0b5c1",
             "student_id": "release-b-corrected",
             "knowledge_id": "K2",
-            "event_id": "196f08e67fd448dd964f4ef9b73ac4bb",
-            "timestamp": "2026-12-17T13:00:01.426Z",
+            "event_id": "e35fc26e8bd94d40ac78f200299c7788",
+            "timestamp": "2026-12-17T13:08:57.741Z",
             "score": 0.0,
             "max_score": 1.0,
             "outcome": "incorrect",
             "evidence": {
               "action": {
-                "action_id": "2588606343144fb4847ae7e3b091bfb6",
+                "action_id": "65bc0b7aa29b412caaa1c0f77bffaad5",
                 "action_type": "assessment",
                 "difficulty": 0.5,
                 "duration_minutes": 10,
@@ -2231,7 +2277,7 @@
                 "evaluator_data_origin": "inferred",
                 "evidence": {
                   "expected_answer": "B",
-                  "material_id": "mat-40c6afd385b45b57ce4c463a",
+                  "material_id": "mat-28c06775c7ff9e1c360dbff3",
                   "normalized_score": 0.0,
                   "question_id": "V12-K2-IND-PRE",
                   "question_type": "single_choice",
@@ -2250,10 +2296,10 @@
                   "提交等待独立评估"
                 ],
                 "student_strategy": "concept_misconception",
-                "submission_id": "c7c451eee26647c6ae2479cb94e1b345"
+                "submission_id": "28b7ce66af4244db8df7b9b29e606843"
               },
               "strategy": "v12-coordinator",
-              "submission_id": "c7c451eee26647c6ae2479cb94e1b345",
+              "submission_id": "28b7ce66af4244db8df7b9b29e606843",
               "transfer": 0.0,
               "understanding": 0.0
             },
@@ -2269,9 +2315,9 @@
             "attempts": 1
           },
           "transition": {
-            "transition_id": "dffe3d622ddd481782f57d66cc940c61",
+            "transition_id": "3db42c63d96745278ef623f3e11ac849",
             "student_id": "release-b-corrected",
-            "trigger_event_id": "196f08e67fd448dd964f4ef9b73ac4bb",
+            "trigger_event_id": "e35fc26e8bd94d40ac78f200299c7788",
             "before_state": {
               "age": 6.0,
               "cognitive_state": {
@@ -2520,20 +2566,20 @@
               "memory_strength": 0.99,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.426Z"
+              "updated_at": "2026-12-17T13:08:57.741Z"
             },
             "evidence": {
               "assessment": {
                 "application": 0.0,
-                "assessment_id": "986d4c7bcc2c40af8b4593b500d0361c",
+                "assessment_id": "07765ee6852d48a8a13333b0aea0b5c1",
                 "attempts": 1,
                 "correctness": false,
                 "data_origin": "simulated",
                 "difficulty": 0.5,
-                "event_id": "196f08e67fd448dd964f4ef9b73ac4bb",
+                "event_id": "e35fc26e8bd94d40ac78f200299c7788",
                 "evidence": {
                   "action": {
-                    "action_id": "2588606343144fb4847ae7e3b091bfb6",
+                    "action_id": "65bc0b7aa29b412caaa1c0f77bffaad5",
                     "action_type": "assessment",
                     "difficulty": 0.5,
                     "duration_minutes": 10,
@@ -2559,7 +2605,7 @@
                     "evaluator_data_origin": "inferred",
                     "evidence": {
                       "expected_answer": "B",
-                      "material_id": "mat-40c6afd385b45b57ce4c463a",
+                      "material_id": "mat-28c06775c7ff9e1c360dbff3",
                       "normalized_score": 0.0,
                       "question_id": "V12-K2-IND-PRE",
                       "question_type": "single_choice",
@@ -2578,10 +2624,10 @@
                       "提交等待独立评估"
                     ],
                     "student_strategy": "concept_misconception",
-                    "submission_id": "c7c451eee26647c6ae2479cb94e1b345"
+                    "submission_id": "28b7ce66af4244db8df7b9b29e606843"
                   },
                   "strategy": "v12-coordinator",
-                  "submission_id": "c7c451eee26647c6ae2479cb94e1b345",
+                  "submission_id": "28b7ce66af4244db8df7b9b29e606843",
                   "transfer": 0.0,
                   "understanding": 0.0
                 },
@@ -2593,23 +2639,23 @@
                 "schema_version": "typlore.assessment/1",
                 "score": 0.0,
                 "student_id": "release-b-corrected",
-                "timestamp": "2026-12-17T13:00:01.426Z",
+                "timestamp": "2026-12-17T13:08:57.741Z",
                 "transfer": 0.0,
                 "understanding": 0.0
               },
-              "assessment_id": "986d4c7bcc2c40af8b4593b500d0361c",
-              "event_id": "196f08e67fd448dd964f4ef9b73ac4bb",
+              "assessment_id": "07765ee6852d48a8a13333b0aea0b5c1",
+              "event_id": "e35fc26e8bd94d40ac78f200299c7788",
               "source": "simulated"
             },
             "update_method": "TyploreEngine.v11",
             "model_version": "typlore-state-engine/6.1",
             "confidence": 0.8,
-            "timestamp": "2026-12-17T13:00:01.426Z"
+            "timestamp": "2026-12-17T13:08:57.741Z"
           },
           "snapshot": {
-            "snapshot_id": "4678563b94f34f309b750b14f2d7e9a7",
+            "snapshot_id": "dc60dac70bae4889824e4bc4f0574711",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.426Z",
+            "timestamp": "2026-12-17T13:08:57.741Z",
             "day_index": 0,
             "state": {
               "age": 6.0,
@@ -2734,21 +2780,21 @@
               "memory_strength": 0.99,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.426Z"
+              "updated_at": "2026-12-17T13:08:57.741Z"
             },
             "source": "state_transition",
             "data_origin": "simulated",
-            "transition_id": "dffe3d622ddd481782f57d66cc940c61",
-            "created_at": "2026-12-17T13:00:01.428Z",
+            "transition_id": "3db42c63d96745278ef623f3e11ac849",
+            "created_at": "2026-12-17T13:08:57.760Z",
             "schema_version": "typlore.v6/1"
           },
           "next_decision": {
-            "decision_id": "2e8779f990c048bdaa35cfaace5fd846",
+            "decision_id": "a9c196b9deed40a0bc563ab13739f6eb",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.429Z",
+            "timestamp": "2026-12-17T13:08:57.760Z",
             "strategy": "rule",
             "selected_action": {
-              "action_id": "7af7496234af437f9b3c63fa0572e4f7",
+              "action_id": "9c40f3a3b8834591b6df0fbf8b061e7f",
               "action_type": "error_diagnosis",
               "difficulty": 0.4,
               "duration_minutes": 15,
@@ -2764,7 +2810,7 @@
             "candidates": [
               {
                 "action": {
-                  "action_id": "7af7496234af437f9b3c63fa0572e4f7",
+                  "action_id": "9c40f3a3b8834591b6df0fbf8b061e7f",
                   "action_type": "error_diagnosis",
                   "difficulty": 0.4,
                   "duration_minutes": 15,
@@ -2793,7 +2839,7 @@
               },
               {
                 "action": {
-                  "action_id": "7e63226a2a184c47bd180816b04e1e86",
+                  "action_id": "ee74b7e2db8c4d58b269283172a0242b",
                   "action_type": "rest",
                   "difficulty": 0.0,
                   "duration_minutes": 10,
@@ -2820,7 +2866,7 @@
               },
               {
                 "action": {
-                  "action_id": "07cae2b5e181475db803a82fadd3ca65",
+                  "action_id": "4e626423fd444bc494e56a1819a1195f",
                   "action_type": "learn_concept",
                   "difficulty": 0.35,
                   "duration_minutes": 25,
@@ -2851,20 +2897,20 @@
             "context": {
               "algorithm_version": "rule-policy/3",
               "context": {
-                "now": "2026-12-17T13:00:01.429Z",
-                "previous_assessment_id": "986d4c7bcc2c40af8b4593b500d0361c",
-                "previous_event_id": "196f08e67fd448dd964f4ef9b73ac4bb",
+                "now": "2026-12-17T13:08:57.760Z",
+                "previous_assessment_id": "07765ee6852d48a8a13333b0aea0b5c1",
+                "previous_event_id": "e35fc26e8bd94d40ac78f200299c7788",
                 "strategy": "rule",
-                "v12_cycle_id": "2a3d44989c3644219fccb93773e52a85"
+                "v12_cycle_id": "76d7968f97bf4c80a496aa3a7c4954a4"
               },
               "state_day_index": 0,
-              "state_updated_at": "2026-12-17T13:00:01.426Z",
+              "state_updated_at": "2026-12-17T13:08:57.741Z",
               "strategy": "rule"
             },
             "model_version": "rule-policy/3/decision-engine-v11"
           },
           "next_action": {
-            "action_id": "7af7496234af437f9b3c63fa0572e4f7",
+            "action_id": "9c40f3a3b8834591b6df0fbf8b061e7f",
             "action_type": "error_diagnosis",
             "difficulty": 0.4,
             "duration_minutes": 15,
@@ -2880,13 +2926,15 @@
           "data_origins": {
             "assessment_record": "simulated",
             "evaluator": "inferred_rule",
+            "model_version": null,
+            "prompt_hash": null,
             "student_answer": "simulated",
-            "student_solver": "simulated"
+            "student_solver": "program_simulated"
           },
           "complete": true
         },
         {
-          "cycle_id": "ddbd6c7af41c426188832299c3f0b553",
+          "cycle_id": "b40a38e7911941feace34da5f6fb7473",
           "student_answer": {
             "answer_text": "B",
             "confidence": 0.82,
@@ -2897,11 +2945,15 @@
               "选择描述速度变化率的选项"
             ],
             "explanation": "依据“B. 速度变化越快，加速度越大”作答。加速度表示速度变化快慢，是速度对时间的变化率。",
+            "generation_source": "program_simulated",
+            "model_provider": null,
+            "model_version": null,
+            "prompt_hash": null,
             "question_id": "V12-K2-TRAIN",
             "strategy": "accurate",
             "student_id": "release-b-corrected",
-            "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8",
-            "submitted_at": "2026-12-17T13:00:01.434Z"
+            "submission_id": "80783a1a9fd046f39209e37b69f24069",
+            "submitted_at": "2026-12-17T13:08:57.763Z"
           },
           "evaluation": {
             "confidence": 0.99,
@@ -2910,7 +2962,7 @@
             "evaluator_data_origin": "inferred",
             "evidence": {
               "expected_answer": "B",
-              "material_id": "mat-1755aa06ecab1bf9c4c5a8bb",
+              "material_id": "mat-9a1c98b5e423d2cbef557c01",
               "normalized_score": 1.0,
               "question_id": "V12-K2-TRAIN",
               "question_type": "single_choice",
@@ -2929,14 +2981,14 @@
               "选择描述速度变化率的选项"
             ],
             "student_strategy": "accurate",
-            "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8"
+            "submission_id": "80783a1a9fd046f39209e37b69f24069"
           },
           "event": {
-            "event_id": "27ba7b868d154882b74915833d720503",
+            "event_id": "073cb0e3305b49c4b04ebc4e5209cb3e",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.434Z",
+            "timestamp": "2026-12-17T13:08:57.763Z",
             "day_index": 0,
-            "session_id": "typlore-v11-8b9b0d0b",
+            "session_id": "typlore-v11-0618325f",
             "event_type": "practice",
             "subject": "物理",
             "knowledge_id": "K2",
@@ -2954,7 +3006,7 @@
               "assessment_only": false,
               "evidence": {
                 "action": {
-                  "action_id": "5a45267c58d3438db51629b6165960e2",
+                  "action_id": "21ea3b8a095446cc82d5216c031e94eb",
                   "action_type": "practice",
                   "difficulty": 0.45,
                   "duration_minutes": 15,
@@ -2980,7 +3032,7 @@
                   "evaluator_data_origin": "inferred",
                   "evidence": {
                     "expected_answer": "B",
-                    "material_id": "mat-1755aa06ecab1bf9c4c5a8bb",
+                    "material_id": "mat-9a1c98b5e423d2cbef557c01",
                     "normalized_score": 1.0,
                     "question_id": "V12-K2-TRAIN",
                     "question_type": "single_choice",
@@ -2999,10 +3051,10 @@
                     "选择描述速度变化率的选项"
                   ],
                   "student_strategy": "accurate",
-                  "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8"
+                  "submission_id": "80783a1a9fd046f39209e37b69f24069"
                 },
                 "strategy": "v12-coordinator",
-                "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8",
+                "submission_id": "80783a1a9fd046f39209e37b69f24069",
                 "transfer": 0.0,
                 "understanding": 1.0
               },
@@ -3011,24 +3063,24 @@
             "evidence_source": "typlore_engine.v11",
             "data_origin": "simulated",
             "schema_version": "typlore.learning_event/1",
-            "recorded_at": "2026-12-17T13:00:01.435Z",
+            "recorded_at": "2026-12-17T13:08:57.763Z",
             "start_time": null,
             "end_time": null,
             "duration_seconds": 900.0,
             "data_source": "v10.engine"
           },
           "assessment": {
-            "assessment_id": "eaada49e3710403bab8c69f2a119f7f2",
+            "assessment_id": "7e6e1c74ebf149c592112a9fd799ab33",
             "student_id": "release-b-corrected",
             "knowledge_id": "K2",
-            "event_id": "27ba7b868d154882b74915833d720503",
-            "timestamp": "2026-12-17T13:00:01.434Z",
+            "event_id": "073cb0e3305b49c4b04ebc4e5209cb3e",
+            "timestamp": "2026-12-17T13:08:57.763Z",
             "score": 1.0,
             "max_score": 1.0,
             "outcome": "correct",
             "evidence": {
               "action": {
-                "action_id": "5a45267c58d3438db51629b6165960e2",
+                "action_id": "21ea3b8a095446cc82d5216c031e94eb",
                 "action_type": "practice",
                 "difficulty": 0.45,
                 "duration_minutes": 15,
@@ -3054,7 +3106,7 @@
                 "evaluator_data_origin": "inferred",
                 "evidence": {
                   "expected_answer": "B",
-                  "material_id": "mat-1755aa06ecab1bf9c4c5a8bb",
+                  "material_id": "mat-9a1c98b5e423d2cbef557c01",
                   "normalized_score": 1.0,
                   "question_id": "V12-K2-TRAIN",
                   "question_type": "single_choice",
@@ -3073,10 +3125,10 @@
                   "选择描述速度变化率的选项"
                 ],
                 "student_strategy": "accurate",
-                "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8"
+                "submission_id": "80783a1a9fd046f39209e37b69f24069"
               },
               "strategy": "v12-coordinator",
-              "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8",
+              "submission_id": "80783a1a9fd046f39209e37b69f24069",
               "transfer": 0.0,
               "understanding": 1.0
             },
@@ -3092,9 +3144,9 @@
             "attempts": 1
           },
           "transition": {
-            "transition_id": "3aedc611afc94247bb931d2aaf0e9bbd",
+            "transition_id": "a62681179cdb44dbaaf9fb52fc564b5c",
             "student_id": "release-b-corrected",
-            "trigger_event_id": "27ba7b868d154882b74915833d720503",
+            "trigger_event_id": "073cb0e3305b49c4b04ebc4e5209cb3e",
             "before_state": {
               "age": 6.0,
               "cognitive_state": {
@@ -3218,7 +3270,7 @@
               "memory_strength": 0.99,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.426Z"
+              "updated_at": "2026-12-17T13:08:57.741Z"
             },
             "after_state": {
               "age": 6.0,
@@ -3229,7 +3281,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.434Z"
+                "timestamp": "2026-12-17T13:08:57.763Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -3267,7 +3319,7 @@
                   "name": "加速度的物理意义",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.434Z",
+                  "timestamp": "2026-12-17T13:08:57.763Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -3343,20 +3395,20 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.434Z"
+              "updated_at": "2026-12-17T13:08:57.763Z"
             },
             "evidence": {
               "assessment": {
                 "application": 1.0,
-                "assessment_id": "eaada49e3710403bab8c69f2a119f7f2",
+                "assessment_id": "7e6e1c74ebf149c592112a9fd799ab33",
                 "attempts": 1,
                 "correctness": true,
                 "data_origin": "simulated",
                 "difficulty": 0.45,
-                "event_id": "27ba7b868d154882b74915833d720503",
+                "event_id": "073cb0e3305b49c4b04ebc4e5209cb3e",
                 "evidence": {
                   "action": {
-                    "action_id": "5a45267c58d3438db51629b6165960e2",
+                    "action_id": "21ea3b8a095446cc82d5216c031e94eb",
                     "action_type": "practice",
                     "difficulty": 0.45,
                     "duration_minutes": 15,
@@ -3382,7 +3434,7 @@
                     "evaluator_data_origin": "inferred",
                     "evidence": {
                       "expected_answer": "B",
-                      "material_id": "mat-1755aa06ecab1bf9c4c5a8bb",
+                      "material_id": "mat-9a1c98b5e423d2cbef557c01",
                       "normalized_score": 1.0,
                       "question_id": "V12-K2-TRAIN",
                       "question_type": "single_choice",
@@ -3401,10 +3453,10 @@
                       "选择描述速度变化率的选项"
                     ],
                     "student_strategy": "accurate",
-                    "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8"
+                    "submission_id": "80783a1a9fd046f39209e37b69f24069"
                   },
                   "strategy": "v12-coordinator",
-                  "submission_id": "5d0a6a2468414e9e8f8c9f3593ae43d8",
+                  "submission_id": "80783a1a9fd046f39209e37b69f24069",
                   "transfer": 0.0,
                   "understanding": 1.0
                 },
@@ -3416,23 +3468,23 @@
                 "schema_version": "typlore.assessment/1",
                 "score": 1.0,
                 "student_id": "release-b-corrected",
-                "timestamp": "2026-12-17T13:00:01.434Z",
+                "timestamp": "2026-12-17T13:08:57.763Z",
                 "transfer": 0.0,
                 "understanding": 1.0
               },
-              "assessment_id": "eaada49e3710403bab8c69f2a119f7f2",
-              "event_id": "27ba7b868d154882b74915833d720503",
+              "assessment_id": "7e6e1c74ebf149c592112a9fd799ab33",
+              "event_id": "073cb0e3305b49c4b04ebc4e5209cb3e",
               "source": "simulated"
             },
             "update_method": "TyploreEngine.v11",
             "model_version": "typlore-state-engine/6.1",
             "confidence": 0.8,
-            "timestamp": "2026-12-17T13:00:01.434Z"
+            "timestamp": "2026-12-17T13:08:57.763Z"
           },
           "snapshot": {
-            "snapshot_id": "c8256723c9c94c5e968c96b585a67722",
+            "snapshot_id": "91675e6f0c314497b3f7a91629d6807c",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.434Z",
+            "timestamp": "2026-12-17T13:08:57.763Z",
             "day_index": 0,
             "state": {
               "age": 6.0,
@@ -3443,7 +3495,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.434Z"
+                "timestamp": "2026-12-17T13:08:57.763Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -3481,7 +3533,7 @@
                   "name": "加速度的物理意义",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.434Z",
+                  "timestamp": "2026-12-17T13:08:57.763Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -3557,21 +3609,21 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.434Z"
+              "updated_at": "2026-12-17T13:08:57.763Z"
             },
             "source": "state_transition",
             "data_origin": "simulated",
-            "transition_id": "3aedc611afc94247bb931d2aaf0e9bbd",
-            "created_at": "2026-12-17T13:00:01.437Z",
+            "transition_id": "a62681179cdb44dbaaf9fb52fc564b5c",
+            "created_at": "2026-12-17T13:08:57.763Z",
             "schema_version": "typlore.v6/1"
           },
           "next_decision": {
-            "decision_id": "86b32dbb3f774e40b32eb57cd9dc5fe9",
+            "decision_id": "d826d88d105b4c43a376d46694fb3a3d",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.437Z",
+            "timestamp": "2026-12-17T13:08:57.763Z",
             "strategy": "rule",
             "selected_action": {
-              "action_id": "a73df6e3367d42f1946191b3155f343d",
+              "action_id": "ebb0938a799a4cc08f1c28dceb064555",
               "action_type": "formula_application",
               "difficulty": 0.5,
               "duration_minutes": 25,
@@ -3587,7 +3639,7 @@
             "candidates": [
               {
                 "action": {
-                  "action_id": "a73df6e3367d42f1946191b3155f343d",
+                  "action_id": "ebb0938a799a4cc08f1c28dceb064555",
                   "action_type": "formula_application",
                   "difficulty": 0.5,
                   "duration_minutes": 25,
@@ -3616,7 +3668,7 @@
               },
               {
                 "action": {
-                  "action_id": "5320d883f31e454e969878b5345638c4",
+                  "action_id": "36edd6dcef6547bb8f3116c25486c05a",
                   "action_type": "learn_concept",
                   "difficulty": 0.4,
                   "duration_minutes": 25,
@@ -3645,7 +3697,7 @@
               },
               {
                 "action": {
-                  "action_id": "d6536a6d04f143d485f3ccfa2921d4a3",
+                  "action_id": "4ef5158b3fa44bc09aaa17ead3f10afb",
                   "action_type": "rest",
                   "difficulty": 0.0,
                   "duration_minutes": 10,
@@ -3672,7 +3724,7 @@
               },
               {
                 "action": {
-                  "action_id": "2af128c5b98b45cc914b49a39eca2282",
+                  "action_id": "b540d7a4d4e4411d9d2997e899583e3b",
                   "action_type": "learn_concept",
                   "difficulty": 0.35,
                   "duration_minutes": 25,
@@ -3703,20 +3755,20 @@
             "context": {
               "algorithm_version": "rule-policy/3",
               "context": {
-                "now": "2026-12-17T13:00:01.437Z",
-                "previous_assessment_id": "eaada49e3710403bab8c69f2a119f7f2",
-                "previous_event_id": "27ba7b868d154882b74915833d720503",
+                "now": "2026-12-17T13:08:57.763Z",
+                "previous_assessment_id": "7e6e1c74ebf149c592112a9fd799ab33",
+                "previous_event_id": "073cb0e3305b49c4b04ebc4e5209cb3e",
                 "strategy": "rule",
-                "v12_cycle_id": "ddbd6c7af41c426188832299c3f0b553"
+                "v12_cycle_id": "b40a38e7911941feace34da5f6fb7473"
               },
               "state_day_index": 1,
-              "state_updated_at": "2026-12-17T13:00:01.434Z",
+              "state_updated_at": "2026-12-17T13:08:57.763Z",
               "strategy": "rule"
             },
             "model_version": "rule-policy/3/decision-engine-v11"
           },
           "next_action": {
-            "action_id": "a73df6e3367d42f1946191b3155f343d",
+            "action_id": "ebb0938a799a4cc08f1c28dceb064555",
             "action_type": "formula_application",
             "difficulty": 0.5,
             "duration_minutes": 25,
@@ -3732,13 +3784,15 @@
           "data_origins": {
             "assessment_record": "simulated",
             "evaluator": "inferred_rule",
+            "model_version": null,
+            "prompt_hash": null,
             "student_answer": "simulated",
-            "student_solver": "simulated"
+            "student_solver": "program_simulated"
           },
           "complete": true
         },
         {
-          "cycle_id": "a53d8e0d0d4d4010a71f293d2cb9e959",
+          "cycle_id": "58549016e3de47aaab67931771da2543",
           "student_answer": {
             "answer_text": "B",
             "confidence": 0.82,
@@ -3749,11 +3803,15 @@
               "选择描述速度变化率的选项"
             ],
             "explanation": "依据“B. 列车速度变化越快，加速度越大”作答。加速度表示速度变化快慢，是速度对时间的变化率。",
+            "generation_source": "program_simulated",
+            "model_provider": null,
+            "model_version": null,
+            "prompt_hash": null,
             "question_id": "V12-K2-IND-POST",
             "strategy": "accurate",
             "student_id": "release-b-corrected",
-            "submission_id": "0d53082e8cb947a4be05351910752724",
-            "submitted_at": "2026-12-17T13:00:01.441Z"
+            "submission_id": "dfbae5622cde4bc7a33bf2223b874747",
+            "submitted_at": "2026-12-17T13:08:57.773Z"
           },
           "evaluation": {
             "confidence": 0.99,
@@ -3762,7 +3820,7 @@
             "evaluator_data_origin": "inferred",
             "evidence": {
               "expected_answer": "B",
-              "material_id": "mat-5dec6de39b594af28e523555",
+              "material_id": "mat-dc49f11736f9a294f83da48f",
               "normalized_score": 1.0,
               "question_id": "V12-K2-IND-POST",
               "question_type": "single_choice",
@@ -3781,14 +3839,14 @@
               "选择描述速度变化率的选项"
             ],
             "student_strategy": "accurate",
-            "submission_id": "0d53082e8cb947a4be05351910752724"
+            "submission_id": "dfbae5622cde4bc7a33bf2223b874747"
           },
           "event": {
-            "event_id": "3b867f1e31e24dfebdeb45dd0fb9e1c2",
+            "event_id": "dedbfff8ac264bebab16f780e161dfe8",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.441Z",
+            "timestamp": "2026-12-17T13:08:57.773Z",
             "day_index": 1,
-            "session_id": "typlore-v11-9c26095c",
+            "session_id": "typlore-v11-20233eaf",
             "event_type": "assessment",
             "subject": "物理",
             "knowledge_id": "K2",
@@ -3806,7 +3864,7 @@
               "assessment_only": true,
               "evidence": {
                 "action": {
-                  "action_id": "bf96914f508f41ef87a7fc2b065314ca",
+                  "action_id": "8ae7c8cf08e347cb9fff624874d43020",
                   "action_type": "assessment",
                   "difficulty": 0.48,
                   "duration_minutes": 10,
@@ -3832,7 +3890,7 @@
                   "evaluator_data_origin": "inferred",
                   "evidence": {
                     "expected_answer": "B",
-                    "material_id": "mat-5dec6de39b594af28e523555",
+                    "material_id": "mat-dc49f11736f9a294f83da48f",
                     "normalized_score": 1.0,
                     "question_id": "V12-K2-IND-POST",
                     "question_type": "single_choice",
@@ -3851,10 +3909,10 @@
                     "选择描述速度变化率的选项"
                   ],
                   "student_strategy": "accurate",
-                  "submission_id": "0d53082e8cb947a4be05351910752724"
+                  "submission_id": "dfbae5622cde4bc7a33bf2223b874747"
                 },
                 "strategy": "v12-coordinator",
-                "submission_id": "0d53082e8cb947a4be05351910752724",
+                "submission_id": "dfbae5622cde4bc7a33bf2223b874747",
                 "transfer": 1.0,
                 "understanding": 1.0
               },
@@ -3863,24 +3921,24 @@
             "evidence_source": "typlore_engine.v11",
             "data_origin": "simulated",
             "schema_version": "typlore.learning_event/1",
-            "recorded_at": "2026-12-17T13:00:01.442Z",
+            "recorded_at": "2026-12-17T13:08:57.773Z",
             "start_time": null,
             "end_time": null,
             "duration_seconds": 600.0,
             "data_source": "v10.engine"
           },
           "assessment": {
-            "assessment_id": "ce2d9b8c7c804ba78b95767a20c33158",
+            "assessment_id": "7606462007364d64a84887626edae378",
             "student_id": "release-b-corrected",
             "knowledge_id": "K2",
-            "event_id": "3b867f1e31e24dfebdeb45dd0fb9e1c2",
-            "timestamp": "2026-12-17T13:00:01.441Z",
+            "event_id": "dedbfff8ac264bebab16f780e161dfe8",
+            "timestamp": "2026-12-17T13:08:57.773Z",
             "score": 1.0,
             "max_score": 1.0,
             "outcome": "correct",
             "evidence": {
               "action": {
-                "action_id": "bf96914f508f41ef87a7fc2b065314ca",
+                "action_id": "8ae7c8cf08e347cb9fff624874d43020",
                 "action_type": "assessment",
                 "difficulty": 0.48,
                 "duration_minutes": 10,
@@ -3906,7 +3964,7 @@
                 "evaluator_data_origin": "inferred",
                 "evidence": {
                   "expected_answer": "B",
-                  "material_id": "mat-5dec6de39b594af28e523555",
+                  "material_id": "mat-dc49f11736f9a294f83da48f",
                   "normalized_score": 1.0,
                   "question_id": "V12-K2-IND-POST",
                   "question_type": "single_choice",
@@ -3925,10 +3983,10 @@
                   "选择描述速度变化率的选项"
                 ],
                 "student_strategy": "accurate",
-                "submission_id": "0d53082e8cb947a4be05351910752724"
+                "submission_id": "dfbae5622cde4bc7a33bf2223b874747"
               },
               "strategy": "v12-coordinator",
-              "submission_id": "0d53082e8cb947a4be05351910752724",
+              "submission_id": "dfbae5622cde4bc7a33bf2223b874747",
               "transfer": 1.0,
               "understanding": 1.0
             },
@@ -3944,9 +4002,9 @@
             "attempts": 1
           },
           "transition": {
-            "transition_id": "3e72cdc77c1e47a289bdad19967290e1",
+            "transition_id": "659d4695320a4cf5861c0847498879fa",
             "student_id": "release-b-corrected",
-            "trigger_event_id": "3b867f1e31e24dfebdeb45dd0fb9e1c2",
+            "trigger_event_id": "dedbfff8ac264bebab16f780e161dfe8",
             "before_state": {
               "age": 6.0,
               "cognitive_state": {
@@ -3956,7 +4014,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.434Z"
+                "timestamp": "2026-12-17T13:08:57.763Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -3994,7 +4052,7 @@
                   "name": "加速度的物理意义",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.434Z",
+                  "timestamp": "2026-12-17T13:08:57.763Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -4070,7 +4128,7 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.434Z"
+              "updated_at": "2026-12-17T13:08:57.763Z"
             },
             "after_state": {
               "age": 6.0,
@@ -4081,7 +4139,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.434Z"
+                "timestamp": "2026-12-17T13:08:57.763Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -4119,7 +4177,7 @@
                   "name": "加速度的物理意义",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.434Z",
+                  "timestamp": "2026-12-17T13:08:57.763Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -4195,20 +4253,20 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.441Z"
+              "updated_at": "2026-12-17T13:08:57.773Z"
             },
             "evidence": {
               "assessment": {
                 "application": 1.0,
-                "assessment_id": "ce2d9b8c7c804ba78b95767a20c33158",
+                "assessment_id": "7606462007364d64a84887626edae378",
                 "attempts": 1,
                 "correctness": true,
                 "data_origin": "simulated",
                 "difficulty": 0.48,
-                "event_id": "3b867f1e31e24dfebdeb45dd0fb9e1c2",
+                "event_id": "dedbfff8ac264bebab16f780e161dfe8",
                 "evidence": {
                   "action": {
-                    "action_id": "bf96914f508f41ef87a7fc2b065314ca",
+                    "action_id": "8ae7c8cf08e347cb9fff624874d43020",
                     "action_type": "assessment",
                     "difficulty": 0.48,
                     "duration_minutes": 10,
@@ -4234,7 +4292,7 @@
                     "evaluator_data_origin": "inferred",
                     "evidence": {
                       "expected_answer": "B",
-                      "material_id": "mat-5dec6de39b594af28e523555",
+                      "material_id": "mat-dc49f11736f9a294f83da48f",
                       "normalized_score": 1.0,
                       "question_id": "V12-K2-IND-POST",
                       "question_type": "single_choice",
@@ -4253,10 +4311,10 @@
                       "选择描述速度变化率的选项"
                     ],
                     "student_strategy": "accurate",
-                    "submission_id": "0d53082e8cb947a4be05351910752724"
+                    "submission_id": "dfbae5622cde4bc7a33bf2223b874747"
                   },
                   "strategy": "v12-coordinator",
-                  "submission_id": "0d53082e8cb947a4be05351910752724",
+                  "submission_id": "dfbae5622cde4bc7a33bf2223b874747",
                   "transfer": 1.0,
                   "understanding": 1.0
                 },
@@ -4268,23 +4326,23 @@
                 "schema_version": "typlore.assessment/1",
                 "score": 1.0,
                 "student_id": "release-b-corrected",
-                "timestamp": "2026-12-17T13:00:01.441Z",
+                "timestamp": "2026-12-17T13:08:57.773Z",
                 "transfer": 1.0,
                 "understanding": 1.0
               },
-              "assessment_id": "ce2d9b8c7c804ba78b95767a20c33158",
-              "event_id": "3b867f1e31e24dfebdeb45dd0fb9e1c2",
+              "assessment_id": "7606462007364d64a84887626edae378",
+              "event_id": "dedbfff8ac264bebab16f780e161dfe8",
               "source": "simulated"
             },
             "update_method": "TyploreEngine.v11",
             "model_version": "typlore-state-engine/6.1",
             "confidence": 0.8,
-            "timestamp": "2026-12-17T13:00:01.441Z"
+            "timestamp": "2026-12-17T13:08:57.773Z"
           },
           "snapshot": {
-            "snapshot_id": "5a5bce6540d1404aafe5cab388092f65",
+            "snapshot_id": "f84bec4be86e46c48362fb9a681639e0",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.441Z",
+            "timestamp": "2026-12-17T13:08:57.773Z",
             "day_index": 0,
             "state": {
               "age": 6.0,
@@ -4295,7 +4353,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.434Z"
+                "timestamp": "2026-12-17T13:08:57.763Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -4333,7 +4391,7 @@
                   "name": "加速度的物理意义",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.434Z",
+                  "timestamp": "2026-12-17T13:08:57.763Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -4409,21 +4467,21 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-b-corrected",
-              "updated_at": "2026-12-17T13:00:01.441Z"
+              "updated_at": "2026-12-17T13:08:57.773Z"
             },
             "source": "state_transition",
             "data_origin": "simulated",
-            "transition_id": "3e72cdc77c1e47a289bdad19967290e1",
-            "created_at": "2026-12-17T13:00:01.443Z",
+            "transition_id": "659d4695320a4cf5861c0847498879fa",
+            "created_at": "2026-12-17T13:08:57.773Z",
             "schema_version": "typlore.v6/1"
           },
           "next_decision": {
-            "decision_id": "9ba39b9bcd8444bfb323ffa4e03491c5",
+            "decision_id": "ffe6bd9cd44a4d0c86057cc6ee26c594",
             "student_id": "release-b-corrected",
-            "timestamp": "2026-12-17T13:00:01.443Z",
+            "timestamp": "2026-12-17T13:08:57.773Z",
             "strategy": "rule",
             "selected_action": {
-              "action_id": "b445031cf9fd4b388f9e5dbc11e8ee2c",
+              "action_id": "2c6869e78b444336a21754d7febce214",
               "action_type": "formula_application",
               "difficulty": 0.5,
               "duration_minutes": 25,
@@ -4439,7 +4497,7 @@
             "candidates": [
               {
                 "action": {
-                  "action_id": "b445031cf9fd4b388f9e5dbc11e8ee2c",
+                  "action_id": "2c6869e78b444336a21754d7febce214",
                   "action_type": "formula_application",
                   "difficulty": 0.5,
                   "duration_minutes": 25,
@@ -4468,7 +4526,7 @@
               },
               {
                 "action": {
-                  "action_id": "a195d3e6f4864fd6ba6a4c83d2ab197f",
+                  "action_id": "88f4ab305d0a471a92ea34e0c66b1cff",
                   "action_type": "learn_concept",
                   "difficulty": 0.4,
                   "duration_minutes": 25,
@@ -4497,7 +4555,7 @@
               },
               {
                 "action": {
-                  "action_id": "20befead82994f17b4e4d457ab0f4eb7",
+                  "action_id": "39d825fd198d44d2ab6c0a875a2f9065",
                   "action_type": "rest",
                   "difficulty": 0.0,
                   "duration_minutes": 10,
@@ -4524,7 +4582,7 @@
               },
               {
                 "action": {
-                  "action_id": "e14a8b03e4ec43b68b85324f17b314dc",
+                  "action_id": "aafdb83535e74eee909abd8496cdb309",
                   "action_type": "learn_concept",
                   "difficulty": 0.35,
                   "duration_minutes": 25,
@@ -4555,20 +4613,20 @@
             "context": {
               "algorithm_version": "rule-policy/3",
               "context": {
-                "now": "2026-12-17T13:00:01.443Z",
-                "previous_assessment_id": "ce2d9b8c7c804ba78b95767a20c33158",
-                "previous_event_id": "3b867f1e31e24dfebdeb45dd0fb9e1c2",
+                "now": "2026-12-17T13:08:57.773Z",
+                "previous_assessment_id": "7606462007364d64a84887626edae378",
+                "previous_event_id": "dedbfff8ac264bebab16f780e161dfe8",
                 "strategy": "rule",
-                "v12_cycle_id": "a53d8e0d0d4d4010a71f293d2cb9e959"
+                "v12_cycle_id": "58549016e3de47aaab67931771da2543"
               },
               "state_day_index": 1,
-              "state_updated_at": "2026-12-17T13:00:01.441Z",
+              "state_updated_at": "2026-12-17T13:08:57.773Z",
               "strategy": "rule"
             },
             "model_version": "rule-policy/3/decision-engine-v11"
           },
           "next_action": {
-            "action_id": "b445031cf9fd4b388f9e5dbc11e8ee2c",
+            "action_id": "2c6869e78b444336a21754d7febce214",
             "action_type": "formula_application",
             "difficulty": 0.5,
             "duration_minutes": 25,
@@ -4584,8 +4642,10 @@
           "data_origins": {
             "assessment_record": "simulated",
             "evaluator": "inferred_rule",
+            "model_version": null,
+            "prompt_hash": null,
             "student_answer": "simulated",
-            "student_solver": "simulated"
+            "student_solver": "program_simulated"
           },
           "complete": true
         }
@@ -4598,8 +4658,8 @@
     "student_id": "release-c-transfer",
     "data_origin": "simulated",
     "training": {
-      "cycle_id": "7555f19e67a14f89a84b346dc8e66e05",
-      "task_id": "52fee2d3933949fcb615233708cc8da9",
+      "cycle_id": "280e6c1e5d294a3ab4c52fda6085682c",
+      "task_id": "480b610689e44d4085d04ef2d0409873",
       "student_id": "release-c-transfer",
       "knowledge_id": "K3",
       "role": "training",
@@ -4627,7 +4687,7 @@
         }
       },
       "action": {
-        "action_id": "89f98cc0da294f9da8f4aae54443acb5",
+        "action_id": "804bbd89b4984a6caa687e079cb300fd",
         "action_type": "practice",
         "difficulty": 0.45,
         "duration_minutes": 15,
@@ -4641,7 +4701,7 @@
         "update_basis": ""
       },
       "student_answer": {
-        "submission_id": "f937f6062ded4e098f5f47c71c311da6",
+        "submission_id": "265890465d01451fb1bd24c9615230d3",
         "question_id": "V12-K3-TRAIN",
         "student_id": "release-c-transfer",
         "answer_text": "B",
@@ -4654,7 +4714,11 @@
         "strategy": "accurate",
         "confidence": 0.82,
         "data_origin": "simulated",
-        "submitted_at": "2026-12-17T13:00:01.465Z"
+        "generation_source": "program_simulated",
+        "model_version": null,
+        "model_provider": null,
+        "prompt_hash": null,
+        "submitted_at": "2026-12-17T13:08:57.789Z"
       },
       "evaluation": {
         "score": 1.0,
@@ -4664,7 +4728,7 @@
         "error_type": null,
         "evidence": {
           "question_id": "V12-K3-TRAIN",
-          "material_id": "mat-e41126c60b69de6b7ecdf231",
+          "material_id": "mat-d29e02b2b4e43c55f690d3c7",
           "question_type": "single_choice",
           "rule": "exact_choice",
           "response": "B",
@@ -4675,7 +4739,7 @@
         "grader_version": "typlore-deterministic-grader/1",
         "evaluation_method": "deterministic_rule",
         "evaluator_data_origin": "inferred",
-        "submission_id": "f937f6062ded4e098f5f47c71c311da6",
+        "submission_id": "265890465d01451fb1bd24c9615230d3",
         "student_answer_explanation": "依据“B. v = v0 + at”作答。匀变速直线运动的速度随时间线性变化。",
         "student_derivation_steps": [
           "写出速度定义与加速度关系",
@@ -4684,10 +4748,10 @@
         ],
         "student_strategy": "accurate"
       },
-      "event_id": "e5bd9a989c3c4b3fb9dc33332099a9be",
-      "assessment_id": "a132035e6d854a5ead19500246876bdd",
-      "transition_id": "8ed84fc6a2e04643ac7e0ab2d24872ba",
-      "snapshot_id": "d04a1390068b48889dfed9a91c03f3a2",
+      "event_id": "52252c50d1d849258aad3158cef991fe",
+      "assessment_id": "3900ac83e80043bc930097260ea14b1b",
+      "transition_id": "01036c39e7ba4fa0b5815ccc95f6a5a4",
+      "snapshot_id": "80e1b935076243339ea8577bad93ad31",
       "before_state": {
         "student_id": "release-c-transfer",
         "age": 6.0,
@@ -4857,7 +4921,7 @@
             "forgetting_level": 0.0,
             "confidence": 0.368,
             "source": "simulated",
-            "timestamp": "2026-12-17T13:00:01.465Z",
+            "timestamp": "2026-12-17T13:08:57.789Z",
             "algorithm_version": "typlore.unknown/1"
           },
           "K4": {
@@ -4909,7 +4973,7 @@
           "motivation": 0.64,
           "confusion": 0.21999999999999997,
           "source": "simulated",
-          "timestamp": "2026-12-17T13:00:01.465Z",
+          "timestamp": "2026-12-17T13:08:57.789Z",
           "algorithm_version": "typlore-state-engine/6.1"
         },
         "learning_state": {
@@ -4924,7 +4988,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.465Z",
+        "updated_at": "2026-12-17T13:08:57.789Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 1,
@@ -4949,21 +5013,23 @@
         "expected_effect": "提升薄弱知识掌握和迁移",
         "evaluation": "同知识点变式练习",
         "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-        "action_id": "ad656e456d414c6c9f9cef95a9fa5d19",
+        "action_id": "bae1da85c3964fa5a007bb630e273b1f",
         "estimated_duration": 25
       },
-      "next_decision_id": "46782e5477de4033a08bece19105cf2b",
+      "next_decision_id": "9cf13823db3c4cc6929a7ed19543efc8",
       "data_origins": {
         "student_answer": "simulated",
-        "student_solver": "simulated",
+        "student_solver": "program_simulated",
+        "model_version": null,
+        "prompt_hash": null,
         "evaluator": "inferred_rule",
         "assessment_record": "simulated"
       },
-      "timestamp": "2026-12-17T13:00:01.465Z"
+      "timestamp": "2026-12-17T13:08:57.789Z"
     },
     "transfer_test": {
-      "cycle_id": "366e05b54dbf46ee8a3e5e12dbc2e659",
-      "task_id": "70e36c9cbc6447849fb141fdb5b33def",
+      "cycle_id": "4bff103143a84376adfad1e53909cd8f",
+      "task_id": "4b41893e75654b94aa68f7ccfde23020",
       "student_id": "release-c-transfer",
       "knowledge_id": "K3",
       "role": "transfer",
@@ -4991,7 +5057,7 @@
         }
       },
       "action": {
-        "action_id": "6738f1975d92400c98c53d1382193216",
+        "action_id": "22801168c7b946dba582b45abc9721a1",
         "action_type": "assessment",
         "difficulty": 0.65,
         "duration_minutes": 10,
@@ -5005,7 +5071,7 @@
         "update_basis": ""
       },
       "student_answer": {
-        "submission_id": "0abf038f24b84c358e4bb93a5da2165d",
+        "submission_id": "26f514cce58443ceb683d8eb8d754245",
         "question_id": "V12-K3-TRANSFER",
         "student_id": "release-c-transfer",
         "answer_text": "C",
@@ -5018,7 +5084,11 @@
         "strategy": "accurate",
         "confidence": 0.82,
         "data_origin": "simulated",
-        "submitted_at": "2026-12-17T13:00:01.471Z"
+        "generation_source": "program_simulated",
+        "model_version": null,
+        "model_provider": null,
+        "prompt_hash": null,
+        "submitted_at": "2026-12-17T13:08:57.805Z"
       },
       "evaluation": {
         "score": 1.0,
@@ -5028,7 +5098,7 @@
         "error_type": null,
         "evidence": {
           "question_id": "V12-K3-TRANSFER",
-          "material_id": "mat-bac9159e7a4b9f52fc427dc5",
+          "material_id": "mat-c5a296f72087d3067ee8646a",
           "question_type": "single_choice",
           "rule": "exact_choice",
           "response": "C",
@@ -5039,7 +5109,7 @@
         "grader_version": "typlore-deterministic-grader/1",
         "evaluation_method": "deterministic_rule",
         "evaluator_data_origin": "inferred",
-        "submission_id": "0abf038f24b84c358e4bb93a5da2165d",
+        "submission_id": "26f514cce58443ceb683d8eb8d754245",
         "student_answer_explanation": "依据“C. 7 m/s”作答。由 v=v0+at 得 1.0+2.0×3.0=7。",
         "student_derivation_steps": [
           "从公开题干提取初速度、加速度和时间",
@@ -5048,10 +5118,10 @@
         ],
         "student_strategy": "accurate"
       },
-      "event_id": "700a26661b874bedb6bac40ba566bea1",
-      "assessment_id": "8ac0fcbb661e472ea2030bba6b0f90f1",
-      "transition_id": "5101e9a467654f84aba321c2db6c2776",
-      "snapshot_id": "5b52fe89603b4783b48c37e80b9c589c",
+      "event_id": "2ae1941c716a419c8593e47b00ecd10d",
+      "assessment_id": "fd22bcd12ba6404ca17620166821c591",
+      "transition_id": "37fe0c57d3404a9eb441ba4cee71af3c",
+      "snapshot_id": "a32904887fcc401eb6f4bfed8b8400c5",
       "before_state": {
         "student_id": "release-c-transfer",
         "age": 6.0,
@@ -5096,7 +5166,7 @@
             "forgetting_level": 0.0,
             "confidence": 0.368,
             "source": "simulated",
-            "timestamp": "2026-12-17T13:00:01.465Z",
+            "timestamp": "2026-12-17T13:08:57.789Z",
             "algorithm_version": "typlore.unknown/1"
           },
           "K4": {
@@ -5148,7 +5218,7 @@
           "motivation": 0.64,
           "confusion": 0.21999999999999997,
           "source": "simulated",
-          "timestamp": "2026-12-17T13:00:01.465Z",
+          "timestamp": "2026-12-17T13:08:57.789Z",
           "algorithm_version": "typlore-state-engine/6.1"
         },
         "learning_state": {
@@ -5163,7 +5233,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.465Z",
+        "updated_at": "2026-12-17T13:08:57.789Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 1,
@@ -5221,7 +5291,7 @@
             "forgetting_level": 0.0,
             "confidence": 0.368,
             "source": "simulated",
-            "timestamp": "2026-12-17T13:00:01.465Z",
+            "timestamp": "2026-12-17T13:08:57.789Z",
             "algorithm_version": "typlore.unknown/1"
           },
           "K4": {
@@ -5273,7 +5343,7 @@
           "motivation": 0.64,
           "confusion": 0.21999999999999997,
           "source": "simulated",
-          "timestamp": "2026-12-17T13:00:01.465Z",
+          "timestamp": "2026-12-17T13:08:57.789Z",
           "algorithm_version": "typlore-state-engine/6.1"
         },
         "learning_state": {
@@ -5288,7 +5358,7 @@
           "known_blockers": [],
           "learning_strategy_history": []
         },
-        "updated_at": "2026-12-17T13:00:01.471Z",
+        "updated_at": "2026-12-17T13:08:57.805Z",
         "data_origin": "simulated",
         "schema_version": "typlore.student_state/1",
         "current_day": 1,
@@ -5313,17 +5383,19 @@
         "expected_effect": "提升薄弱知识掌握和迁移",
         "evaluation": "同知识点变式练习",
         "update_basis": "正确率、理解、应用、迁移和遗忘水平",
-        "action_id": "54b3a7c582654bdca7516c0d6f9da860",
+        "action_id": "abc6191aaec14e28aa5d5526edbb99c8",
         "estimated_duration": 25
       },
-      "next_decision_id": "662c57610d914c649299ed9d36f231ba",
+      "next_decision_id": "bd574207a6d943e1869c2850eac957a8",
       "data_origins": {
         "student_answer": "simulated",
-        "student_solver": "simulated",
+        "student_solver": "program_simulated",
+        "model_version": null,
+        "prompt_hash": null,
         "evaluator": "inferred_rule",
         "assessment_record": "simulated"
       },
-      "timestamp": "2026-12-17T13:00:01.471Z"
+      "timestamp": "2026-12-17T13:08:57.805Z"
     },
     "training_question_id": "V12-K3-TRAIN",
     "transfer_question_id": "V12-K3-TRANSFER",
@@ -5338,7 +5410,7 @@
       "all_cycles_complete": true,
       "cycles": [
         {
-          "cycle_id": "7555f19e67a14f89a84b346dc8e66e05",
+          "cycle_id": "280e6c1e5d294a3ab4c52fda6085682c",
           "student_answer": {
             "answer_text": "B",
             "confidence": 0.82,
@@ -5349,11 +5421,15 @@
               "选择该关系式"
             ],
             "explanation": "依据“B. v = v0 + at”作答。匀变速直线运动的速度随时间线性变化。",
+            "generation_source": "program_simulated",
+            "model_provider": null,
+            "model_version": null,
+            "prompt_hash": null,
             "question_id": "V12-K3-TRAIN",
             "strategy": "accurate",
             "student_id": "release-c-transfer",
-            "submission_id": "f937f6062ded4e098f5f47c71c311da6",
-            "submitted_at": "2026-12-17T13:00:01.465Z"
+            "submission_id": "265890465d01451fb1bd24c9615230d3",
+            "submitted_at": "2026-12-17T13:08:57.789Z"
           },
           "evaluation": {
             "confidence": 0.99,
@@ -5362,7 +5438,7 @@
             "evaluator_data_origin": "inferred",
             "evidence": {
               "expected_answer": "B",
-              "material_id": "mat-e41126c60b69de6b7ecdf231",
+              "material_id": "mat-d29e02b2b4e43c55f690d3c7",
               "normalized_score": 1.0,
               "question_id": "V12-K3-TRAIN",
               "question_type": "single_choice",
@@ -5381,14 +5457,14 @@
               "选择该关系式"
             ],
             "student_strategy": "accurate",
-            "submission_id": "f937f6062ded4e098f5f47c71c311da6"
+            "submission_id": "265890465d01451fb1bd24c9615230d3"
           },
           "event": {
-            "event_id": "e5bd9a989c3c4b3fb9dc33332099a9be",
+            "event_id": "52252c50d1d849258aad3158cef991fe",
             "student_id": "release-c-transfer",
-            "timestamp": "2026-12-17T13:00:01.465Z",
+            "timestamp": "2026-12-17T13:08:57.789Z",
             "day_index": 0,
-            "session_id": "typlore-v11-0801a333",
+            "session_id": "typlore-v11-8a8ae655",
             "event_type": "practice",
             "subject": "物理",
             "knowledge_id": "K3",
@@ -5406,7 +5482,7 @@
               "assessment_only": false,
               "evidence": {
                 "action": {
-                  "action_id": "89f98cc0da294f9da8f4aae54443acb5",
+                  "action_id": "804bbd89b4984a6caa687e079cb300fd",
                   "action_type": "practice",
                   "difficulty": 0.45,
                   "duration_minutes": 15,
@@ -5432,7 +5508,7 @@
                   "evaluator_data_origin": "inferred",
                   "evidence": {
                     "expected_answer": "B",
-                    "material_id": "mat-e41126c60b69de6b7ecdf231",
+                    "material_id": "mat-d29e02b2b4e43c55f690d3c7",
                     "normalized_score": 1.0,
                     "question_id": "V12-K3-TRAIN",
                     "question_type": "single_choice",
@@ -5451,10 +5527,10 @@
                     "选择该关系式"
                   ],
                   "student_strategy": "accurate",
-                  "submission_id": "f937f6062ded4e098f5f47c71c311da6"
+                  "submission_id": "265890465d01451fb1bd24c9615230d3"
                 },
                 "strategy": "v12-coordinator",
-                "submission_id": "f937f6062ded4e098f5f47c71c311da6",
+                "submission_id": "265890465d01451fb1bd24c9615230d3",
                 "transfer": 0.0,
                 "understanding": 1.0
               },
@@ -5463,24 +5539,24 @@
             "evidence_source": "typlore_engine.v11",
             "data_origin": "simulated",
             "schema_version": "typlore.learning_event/1",
-            "recorded_at": "2026-12-17T13:00:01.465Z",
+            "recorded_at": "2026-12-17T13:08:57.789Z",
             "start_time": null,
             "end_time": null,
             "duration_seconds": 900.0,
             "data_source": "v10.engine"
           },
           "assessment": {
-            "assessment_id": "a132035e6d854a5ead19500246876bdd",
+            "assessment_id": "3900ac83e80043bc930097260ea14b1b",
             "student_id": "release-c-transfer",
             "knowledge_id": "K3",
-            "event_id": "e5bd9a989c3c4b3fb9dc33332099a9be",
-            "timestamp": "2026-12-17T13:00:01.465Z",
+            "event_id": "52252c50d1d849258aad3158cef991fe",
+            "timestamp": "2026-12-17T13:08:57.789Z",
             "score": 1.0,
             "max_score": 1.0,
             "outcome": "correct",
             "evidence": {
               "action": {
-                "action_id": "89f98cc0da294f9da8f4aae54443acb5",
+                "action_id": "804bbd89b4984a6caa687e079cb300fd",
                 "action_type": "practice",
                 "difficulty": 0.45,
                 "duration_minutes": 15,
@@ -5506,7 +5582,7 @@
                 "evaluator_data_origin": "inferred",
                 "evidence": {
                   "expected_answer": "B",
-                  "material_id": "mat-e41126c60b69de6b7ecdf231",
+                  "material_id": "mat-d29e02b2b4e43c55f690d3c7",
                   "normalized_score": 1.0,
                   "question_id": "V12-K3-TRAIN",
                   "question_type": "single_choice",
@@ -5525,10 +5601,10 @@
                   "选择该关系式"
                 ],
                 "student_strategy": "accurate",
-                "submission_id": "f937f6062ded4e098f5f47c71c311da6"
+                "submission_id": "265890465d01451fb1bd24c9615230d3"
               },
               "strategy": "v12-coordinator",
-              "submission_id": "f937f6062ded4e098f5f47c71c311da6",
+              "submission_id": "265890465d01451fb1bd24c9615230d3",
               "transfer": 0.0,
               "understanding": 1.0
             },
@@ -5544,9 +5620,9 @@
             "attempts": 1
           },
           "transition": {
-            "transition_id": "8ed84fc6a2e04643ac7e0ab2d24872ba",
+            "transition_id": "01036c39e7ba4fa0b5815ccc95f6a5a4",
             "student_id": "release-c-transfer",
-            "trigger_event_id": "e5bd9a989c3c4b3fb9dc33332099a9be",
+            "trigger_event_id": "52252c50d1d849258aad3158cef991fe",
             "before_state": {
               "age": 6.0,
               "cognitive_state": {
@@ -5681,7 +5757,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.465Z"
+                "timestamp": "2026-12-17T13:08:57.789Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -5733,7 +5809,7 @@
                   "name": "速度与时间的关系",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.465Z",
+                  "timestamp": "2026-12-17T13:08:57.789Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -5795,20 +5871,20 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-c-transfer",
-              "updated_at": "2026-12-17T13:00:01.465Z"
+              "updated_at": "2026-12-17T13:08:57.789Z"
             },
             "evidence": {
               "assessment": {
                 "application": 1.0,
-                "assessment_id": "a132035e6d854a5ead19500246876bdd",
+                "assessment_id": "3900ac83e80043bc930097260ea14b1b",
                 "attempts": 1,
                 "correctness": true,
                 "data_origin": "simulated",
                 "difficulty": 0.45,
-                "event_id": "e5bd9a989c3c4b3fb9dc33332099a9be",
+                "event_id": "52252c50d1d849258aad3158cef991fe",
                 "evidence": {
                   "action": {
-                    "action_id": "89f98cc0da294f9da8f4aae54443acb5",
+                    "action_id": "804bbd89b4984a6caa687e079cb300fd",
                     "action_type": "practice",
                     "difficulty": 0.45,
                     "duration_minutes": 15,
@@ -5834,7 +5910,7 @@
                     "evaluator_data_origin": "inferred",
                     "evidence": {
                       "expected_answer": "B",
-                      "material_id": "mat-e41126c60b69de6b7ecdf231",
+                      "material_id": "mat-d29e02b2b4e43c55f690d3c7",
                       "normalized_score": 1.0,
                       "question_id": "V12-K3-TRAIN",
                       "question_type": "single_choice",
@@ -5853,10 +5929,10 @@
                       "选择该关系式"
                     ],
                     "student_strategy": "accurate",
-                    "submission_id": "f937f6062ded4e098f5f47c71c311da6"
+                    "submission_id": "265890465d01451fb1bd24c9615230d3"
                   },
                   "strategy": "v12-coordinator",
-                  "submission_id": "f937f6062ded4e098f5f47c71c311da6",
+                  "submission_id": "265890465d01451fb1bd24c9615230d3",
                   "transfer": 0.0,
                   "understanding": 1.0
                 },
@@ -5868,23 +5944,23 @@
                 "schema_version": "typlore.assessment/1",
                 "score": 1.0,
                 "student_id": "release-c-transfer",
-                "timestamp": "2026-12-17T13:00:01.465Z",
+                "timestamp": "2026-12-17T13:08:57.789Z",
                 "transfer": 0.0,
                 "understanding": 1.0
               },
-              "assessment_id": "a132035e6d854a5ead19500246876bdd",
-              "event_id": "e5bd9a989c3c4b3fb9dc33332099a9be",
+              "assessment_id": "3900ac83e80043bc930097260ea14b1b",
+              "event_id": "52252c50d1d849258aad3158cef991fe",
               "source": "simulated"
             },
             "update_method": "TyploreEngine.v11",
             "model_version": "typlore-state-engine/6.1",
             "confidence": 0.8,
-            "timestamp": "2026-12-17T13:00:01.465Z"
+            "timestamp": "2026-12-17T13:08:57.789Z"
           },
           "snapshot": {
-            "snapshot_id": "d04a1390068b48889dfed9a91c03f3a2",
+            "snapshot_id": "80e1b935076243339ea8577bad93ad31",
             "student_id": "release-c-transfer",
-            "timestamp": "2026-12-17T13:00:01.465Z",
+            "timestamp": "2026-12-17T13:08:57.789Z",
             "day_index": 0,
             "state": {
               "age": 6.0,
@@ -5895,7 +5971,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.465Z"
+                "timestamp": "2026-12-17T13:08:57.789Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -5947,7 +6023,7 @@
                   "name": "速度与时间的关系",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.465Z",
+                  "timestamp": "2026-12-17T13:08:57.789Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -6009,21 +6085,21 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-c-transfer",
-              "updated_at": "2026-12-17T13:00:01.465Z"
+              "updated_at": "2026-12-17T13:08:57.789Z"
             },
             "source": "state_transition",
             "data_origin": "simulated",
-            "transition_id": "8ed84fc6a2e04643ac7e0ab2d24872ba",
-            "created_at": "2026-12-17T13:00:01.467Z",
+            "transition_id": "01036c39e7ba4fa0b5815ccc95f6a5a4",
+            "created_at": "2026-12-17T13:08:57.789Z",
             "schema_version": "typlore.v6/1"
           },
           "next_decision": {
-            "decision_id": "46782e5477de4033a08bece19105cf2b",
+            "decision_id": "9cf13823db3c4cc6929a7ed19543efc8",
             "student_id": "release-c-transfer",
-            "timestamp": "2026-12-17T13:00:01.467Z",
+            "timestamp": "2026-12-17T13:08:57.789Z",
             "strategy": "rule",
             "selected_action": {
-              "action_id": "ad656e456d414c6c9f9cef95a9fa5d19",
+              "action_id": "bae1da85c3964fa5a007bb630e273b1f",
               "action_type": "learn_concept",
               "difficulty": 0.4,
               "duration_minutes": 25,
@@ -6039,7 +6115,7 @@
             "candidates": [
               {
                 "action": {
-                  "action_id": "ad656e456d414c6c9f9cef95a9fa5d19",
+                  "action_id": "bae1da85c3964fa5a007bb630e273b1f",
                   "action_type": "learn_concept",
                   "difficulty": 0.4,
                   "duration_minutes": 25,
@@ -6068,7 +6144,7 @@
               },
               {
                 "action": {
-                  "action_id": "f1600d80b62d4cda97cf762c15eac4d8",
+                  "action_id": "e3a33208e2df40dc8d8018ad1af2c4b4",
                   "action_type": "formula_application",
                   "difficulty": 0.65,
                   "duration_minutes": 25,
@@ -6097,7 +6173,7 @@
               },
               {
                 "action": {
-                  "action_id": "35371c94fbd0456198b477650bb3d1b6",
+                  "action_id": "f609998fac804987b1674123b7190a22",
                   "action_type": "rest",
                   "difficulty": 0.0,
                   "duration_minutes": 10,
@@ -6124,7 +6200,7 @@
               },
               {
                 "action": {
-                  "action_id": "2b51774ef04c4fc9bc5973c7497ddf06",
+                  "action_id": "14749ca80e104f378299cdbad1e4d7c3",
                   "action_type": "learn_concept",
                   "difficulty": 0.35,
                   "duration_minutes": 25,
@@ -6155,20 +6231,20 @@
             "context": {
               "algorithm_version": "rule-policy/3",
               "context": {
-                "now": "2026-12-17T13:00:01.467Z",
-                "previous_assessment_id": "a132035e6d854a5ead19500246876bdd",
-                "previous_event_id": "e5bd9a989c3c4b3fb9dc33332099a9be",
+                "now": "2026-12-17T13:08:57.789Z",
+                "previous_assessment_id": "3900ac83e80043bc930097260ea14b1b",
+                "previous_event_id": "52252c50d1d849258aad3158cef991fe",
                 "strategy": "rule",
-                "v12_cycle_id": "7555f19e67a14f89a84b346dc8e66e05"
+                "v12_cycle_id": "280e6c1e5d294a3ab4c52fda6085682c"
               },
               "state_day_index": 1,
-              "state_updated_at": "2026-12-17T13:00:01.465Z",
+              "state_updated_at": "2026-12-17T13:08:57.789Z",
               "strategy": "rule"
             },
             "model_version": "rule-policy/3/decision-engine-v11"
           },
           "next_action": {
-            "action_id": "ad656e456d414c6c9f9cef95a9fa5d19",
+            "action_id": "bae1da85c3964fa5a007bb630e273b1f",
             "action_type": "learn_concept",
             "difficulty": 0.4,
             "duration_minutes": 25,
@@ -6184,13 +6260,15 @@
           "data_origins": {
             "assessment_record": "simulated",
             "evaluator": "inferred_rule",
+            "model_version": null,
+            "prompt_hash": null,
             "student_answer": "simulated",
-            "student_solver": "simulated"
+            "student_solver": "program_simulated"
           },
           "complete": true
         },
         {
-          "cycle_id": "366e05b54dbf46ee8a3e5e12dbc2e659",
+          "cycle_id": "4bff103143a84376adfad1e53909cd8f",
           "student_answer": {
             "answer_text": "C",
             "confidence": 0.82,
@@ -6201,11 +6279,15 @@
               "计算得到 7 并匹配可见选项"
             ],
             "explanation": "依据“C. 7 m/s”作答。由 v=v0+at 得 1.0+2.0×3.0=7。",
+            "generation_source": "program_simulated",
+            "model_provider": null,
+            "model_version": null,
+            "prompt_hash": null,
             "question_id": "V12-K3-TRANSFER",
             "strategy": "accurate",
             "student_id": "release-c-transfer",
-            "submission_id": "0abf038f24b84c358e4bb93a5da2165d",
-            "submitted_at": "2026-12-17T13:00:01.471Z"
+            "submission_id": "26f514cce58443ceb683d8eb8d754245",
+            "submitted_at": "2026-12-17T13:08:57.805Z"
           },
           "evaluation": {
             "confidence": 0.99,
@@ -6214,7 +6296,7 @@
             "evaluator_data_origin": "inferred",
             "evidence": {
               "expected_answer": "C",
-              "material_id": "mat-bac9159e7a4b9f52fc427dc5",
+              "material_id": "mat-c5a296f72087d3067ee8646a",
               "normalized_score": 1.0,
               "question_id": "V12-K3-TRANSFER",
               "question_type": "single_choice",
@@ -6233,14 +6315,14 @@
               "计算得到 7 并匹配可见选项"
             ],
             "student_strategy": "accurate",
-            "submission_id": "0abf038f24b84c358e4bb93a5da2165d"
+            "submission_id": "26f514cce58443ceb683d8eb8d754245"
           },
           "event": {
-            "event_id": "700a26661b874bedb6bac40ba566bea1",
+            "event_id": "2ae1941c716a419c8593e47b00ecd10d",
             "student_id": "release-c-transfer",
-            "timestamp": "2026-12-17T13:00:01.471Z",
+            "timestamp": "2026-12-17T13:08:57.805Z",
             "day_index": 1,
-            "session_id": "typlore-v11-21937496",
+            "session_id": "typlore-v11-2b70dec6",
             "event_type": "assessment",
             "subject": "物理",
             "knowledge_id": "K3",
@@ -6258,7 +6340,7 @@
               "assessment_only": true,
               "evidence": {
                 "action": {
-                  "action_id": "6738f1975d92400c98c53d1382193216",
+                  "action_id": "22801168c7b946dba582b45abc9721a1",
                   "action_type": "assessment",
                   "difficulty": 0.65,
                   "duration_minutes": 10,
@@ -6284,7 +6366,7 @@
                   "evaluator_data_origin": "inferred",
                   "evidence": {
                     "expected_answer": "C",
-                    "material_id": "mat-bac9159e7a4b9f52fc427dc5",
+                    "material_id": "mat-c5a296f72087d3067ee8646a",
                     "normalized_score": 1.0,
                     "question_id": "V12-K3-TRANSFER",
                     "question_type": "single_choice",
@@ -6303,10 +6385,10 @@
                     "计算得到 7 并匹配可见选项"
                   ],
                   "student_strategy": "accurate",
-                  "submission_id": "0abf038f24b84c358e4bb93a5da2165d"
+                  "submission_id": "26f514cce58443ceb683d8eb8d754245"
                 },
                 "strategy": "v12-coordinator",
-                "submission_id": "0abf038f24b84c358e4bb93a5da2165d",
+                "submission_id": "26f514cce58443ceb683d8eb8d754245",
                 "transfer": 1.0,
                 "understanding": 1.0
               },
@@ -6315,24 +6397,24 @@
             "evidence_source": "typlore_engine.v11",
             "data_origin": "simulated",
             "schema_version": "typlore.learning_event/1",
-            "recorded_at": "2026-12-17T13:00:01.472Z",
+            "recorded_at": "2026-12-17T13:08:57.805Z",
             "start_time": null,
             "end_time": null,
             "duration_seconds": 600.0,
             "data_source": "v10.engine"
           },
           "assessment": {
-            "assessment_id": "8ac0fcbb661e472ea2030bba6b0f90f1",
+            "assessment_id": "fd22bcd12ba6404ca17620166821c591",
             "student_id": "release-c-transfer",
             "knowledge_id": "K3",
-            "event_id": "700a26661b874bedb6bac40ba566bea1",
-            "timestamp": "2026-12-17T13:00:01.471Z",
+            "event_id": "2ae1941c716a419c8593e47b00ecd10d",
+            "timestamp": "2026-12-17T13:08:57.805Z",
             "score": 1.0,
             "max_score": 1.0,
             "outcome": "correct",
             "evidence": {
               "action": {
-                "action_id": "6738f1975d92400c98c53d1382193216",
+                "action_id": "22801168c7b946dba582b45abc9721a1",
                 "action_type": "assessment",
                 "difficulty": 0.65,
                 "duration_minutes": 10,
@@ -6358,7 +6440,7 @@
                 "evaluator_data_origin": "inferred",
                 "evidence": {
                   "expected_answer": "C",
-                  "material_id": "mat-bac9159e7a4b9f52fc427dc5",
+                  "material_id": "mat-c5a296f72087d3067ee8646a",
                   "normalized_score": 1.0,
                   "question_id": "V12-K3-TRANSFER",
                   "question_type": "single_choice",
@@ -6377,10 +6459,10 @@
                   "计算得到 7 并匹配可见选项"
                 ],
                 "student_strategy": "accurate",
-                "submission_id": "0abf038f24b84c358e4bb93a5da2165d"
+                "submission_id": "26f514cce58443ceb683d8eb8d754245"
               },
               "strategy": "v12-coordinator",
-              "submission_id": "0abf038f24b84c358e4bb93a5da2165d",
+              "submission_id": "26f514cce58443ceb683d8eb8d754245",
               "transfer": 1.0,
               "understanding": 1.0
             },
@@ -6396,9 +6478,9 @@
             "attempts": 1
           },
           "transition": {
-            "transition_id": "5101e9a467654f84aba321c2db6c2776",
+            "transition_id": "37fe0c57d3404a9eb441ba4cee71af3c",
             "student_id": "release-c-transfer",
-            "trigger_event_id": "700a26661b874bedb6bac40ba566bea1",
+            "trigger_event_id": "2ae1941c716a419c8593e47b00ecd10d",
             "before_state": {
               "age": 6.0,
               "cognitive_state": {
@@ -6408,7 +6490,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.465Z"
+                "timestamp": "2026-12-17T13:08:57.789Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -6460,7 +6542,7 @@
                   "name": "速度与时间的关系",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.465Z",
+                  "timestamp": "2026-12-17T13:08:57.789Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -6522,7 +6604,7 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-c-transfer",
-              "updated_at": "2026-12-17T13:00:01.465Z"
+              "updated_at": "2026-12-17T13:08:57.789Z"
             },
             "after_state": {
               "age": 6.0,
@@ -6533,7 +6615,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.465Z"
+                "timestamp": "2026-12-17T13:08:57.789Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -6585,7 +6667,7 @@
                   "name": "速度与时间的关系",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.465Z",
+                  "timestamp": "2026-12-17T13:08:57.789Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -6647,20 +6729,20 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-c-transfer",
-              "updated_at": "2026-12-17T13:00:01.471Z"
+              "updated_at": "2026-12-17T13:08:57.805Z"
             },
             "evidence": {
               "assessment": {
                 "application": 1.0,
-                "assessment_id": "8ac0fcbb661e472ea2030bba6b0f90f1",
+                "assessment_id": "fd22bcd12ba6404ca17620166821c591",
                 "attempts": 1,
                 "correctness": true,
                 "data_origin": "simulated",
                 "difficulty": 0.65,
-                "event_id": "700a26661b874bedb6bac40ba566bea1",
+                "event_id": "2ae1941c716a419c8593e47b00ecd10d",
                 "evidence": {
                   "action": {
-                    "action_id": "6738f1975d92400c98c53d1382193216",
+                    "action_id": "22801168c7b946dba582b45abc9721a1",
                     "action_type": "assessment",
                     "difficulty": 0.65,
                     "duration_minutes": 10,
@@ -6686,7 +6768,7 @@
                     "evaluator_data_origin": "inferred",
                     "evidence": {
                       "expected_answer": "C",
-                      "material_id": "mat-bac9159e7a4b9f52fc427dc5",
+                      "material_id": "mat-c5a296f72087d3067ee8646a",
                       "normalized_score": 1.0,
                       "question_id": "V12-K3-TRANSFER",
                       "question_type": "single_choice",
@@ -6705,10 +6787,10 @@
                       "计算得到 7 并匹配可见选项"
                     ],
                     "student_strategy": "accurate",
-                    "submission_id": "0abf038f24b84c358e4bb93a5da2165d"
+                    "submission_id": "26f514cce58443ceb683d8eb8d754245"
                   },
                   "strategy": "v12-coordinator",
-                  "submission_id": "0abf038f24b84c358e4bb93a5da2165d",
+                  "submission_id": "26f514cce58443ceb683d8eb8d754245",
                   "transfer": 1.0,
                   "understanding": 1.0
                 },
@@ -6720,23 +6802,23 @@
                 "schema_version": "typlore.assessment/1",
                 "score": 1.0,
                 "student_id": "release-c-transfer",
-                "timestamp": "2026-12-17T13:00:01.471Z",
+                "timestamp": "2026-12-17T13:08:57.805Z",
                 "transfer": 1.0,
                 "understanding": 1.0
               },
-              "assessment_id": "8ac0fcbb661e472ea2030bba6b0f90f1",
-              "event_id": "700a26661b874bedb6bac40ba566bea1",
+              "assessment_id": "fd22bcd12ba6404ca17620166821c591",
+              "event_id": "2ae1941c716a419c8593e47b00ecd10d",
               "source": "simulated"
             },
             "update_method": "TyploreEngine.v11",
             "model_version": "typlore-state-engine/6.1",
             "confidence": 0.8,
-            "timestamp": "2026-12-17T13:00:01.471Z"
+            "timestamp": "2026-12-17T13:08:57.805Z"
           },
           "snapshot": {
-            "snapshot_id": "5b52fe89603b4783b48c37e80b9c589c",
+            "snapshot_id": "a32904887fcc401eb6f4bfed8b8400c5",
             "student_id": "release-c-transfer",
-            "timestamp": "2026-12-17T13:00:01.471Z",
+            "timestamp": "2026-12-17T13:08:57.805Z",
             "day_index": 0,
             "state": {
               "age": 6.0,
@@ -6747,7 +6829,7 @@
                 "fatigue": 0.25,
                 "motivation": 0.64,
                 "source": "simulated",
-                "timestamp": "2026-12-17T13:00:01.465Z"
+                "timestamp": "2026-12-17T13:08:57.789Z"
               },
               "current_day": 1,
               "current_goal": "建立可追踪的学习证据",
@@ -6799,7 +6881,7 @@
                   "name": "速度与时间的关系",
                   "source": "simulated",
                   "subject": "物理",
-                  "timestamp": "2026-12-17T13:00:01.465Z",
+                  "timestamp": "2026-12-17T13:08:57.789Z",
                   "transfer": 0.0,
                   "understanding": 0.5
                 },
@@ -6861,21 +6943,21 @@
               "memory_strength": 1.0,
               "schema_version": "typlore.student_state/1",
               "student_id": "release-c-transfer",
-              "updated_at": "2026-12-17T13:00:01.471Z"
+              "updated_at": "2026-12-17T13:08:57.805Z"
             },
             "source": "state_transition",
             "data_origin": "simulated",
-            "transition_id": "5101e9a467654f84aba321c2db6c2776",
-            "created_at": "2026-12-17T13:00:01.474Z",
+            "transition_id": "37fe0c57d3404a9eb441ba4cee71af3c",
+            "created_at": "2026-12-17T13:08:57.805Z",
             "schema_version": "typlore.v6/1"
           },
           "next_decision": {
-            "decision_id": "662c57610d914c649299ed9d36f231ba",
+            "decision_id": "bd574207a6d943e1869c2850eac957a8",
             "student_id": "release-c-transfer",
-            "timestamp": "2026-12-17T13:00:01.474Z",
+            "timestamp": "2026-12-17T13:08:57.805Z",
             "strategy": "rule",
             "selected_action": {
-              "action_id": "54b3a7c582654bdca7516c0d6f9da860",
+              "action_id": "abc6191aaec14e28aa5d5526edbb99c8",
               "action_type": "learn_concept",
               "difficulty": 0.4,
               "duration_minutes": 25,
@@ -6891,7 +6973,7 @@
             "candidates": [
               {
                 "action": {
-                  "action_id": "54b3a7c582654bdca7516c0d6f9da860",
+                  "action_id": "abc6191aaec14e28aa5d5526edbb99c8",
                   "action_type": "learn_concept",
                   "difficulty": 0.4,
                   "duration_minutes": 25,
@@ -6920,7 +7002,7 @@
               },
               {
                 "action": {
-                  "action_id": "64d617c018e9471bb7011b1fce94a75b",
+                  "action_id": "0a2b4f7d709a4b5987d1f8e642463c95",
                   "action_type": "formula_application",
                   "difficulty": 0.65,
                   "duration_minutes": 25,
@@ -6949,7 +7031,7 @@
               },
               {
                 "action": {
-                  "action_id": "77c2f22a52a64c98a1c32a02ceaa17f0",
+                  "action_id": "22126f1f59394df7a9cfbc7cfd5d842e",
                   "action_type": "rest",
                   "difficulty": 0.0,
                   "duration_minutes": 10,
@@ -6976,7 +7058,7 @@
               },
               {
                 "action": {
-                  "action_id": "cc0b9c048424427d96db21f7dcd00e1e",
+                  "action_id": "23b8693050f643a5a87e6745c0b1206d",
                   "action_type": "learn_concept",
                   "difficulty": 0.35,
                   "duration_minutes": 25,
@@ -7007,20 +7089,20 @@
             "context": {
               "algorithm_version": "rule-policy/3",
               "context": {
-                "now": "2026-12-17T13:00:01.474Z",
-                "previous_assessment_id": "8ac0fcbb661e472ea2030bba6b0f90f1",
-                "previous_event_id": "700a26661b874bedb6bac40ba566bea1",
+                "now": "2026-12-17T13:08:57.805Z",
+                "previous_assessment_id": "fd22bcd12ba6404ca17620166821c591",
+                "previous_event_id": "2ae1941c716a419c8593e47b00ecd10d",
                 "strategy": "rule",
-                "v12_cycle_id": "366e05b54dbf46ee8a3e5e12dbc2e659"
+                "v12_cycle_id": "4bff103143a84376adfad1e53909cd8f"
               },
               "state_day_index": 1,
-              "state_updated_at": "2026-12-17T13:00:01.471Z",
+              "state_updated_at": "2026-12-17T13:08:57.805Z",
               "strategy": "rule"
             },
             "model_version": "rule-policy/3/decision-engine-v11"
           },
           "next_action": {
-            "action_id": "54b3a7c582654bdca7516c0d6f9da860",
+            "action_id": "abc6191aaec14e28aa5d5526edbb99c8",
             "action_type": "learn_concept",
             "difficulty": 0.4,
             "duration_minutes": 25,
@@ -7036,13 +7118,91 @@
           "data_origins": {
             "assessment_record": "simulated",
             "evaluator": "inferred_rule",
+            "model_version": null,
+            "prompt_hash": null,
             "student_answer": "simulated",
-            "student_solver": "simulated"
+            "student_solver": "program_simulated"
           },
           "complete": true
         }
       ],
       "data_origin": "simulated"
     }
+  },
+  "repeated_runs": {
+    "data_origin": "simulated",
+    "repeats": 3,
+    "seed_start": 20261217,
+    "records": [
+      {
+        "repeat": 0,
+        "seed": 20261217,
+        "run_prefix": "release-series-r000-s20261217",
+        "a_action_changed": true,
+        "a_grades_independent": true,
+        "b_error_corrected": true,
+        "c_transfer_correct": true
+      },
+      {
+        "repeat": 1,
+        "seed": 20261218,
+        "run_prefix": "release-series-r001-s20261218",
+        "a_action_changed": true,
+        "a_grades_independent": true,
+        "b_error_corrected": true,
+        "c_transfer_correct": true
+      },
+      {
+        "repeat": 2,
+        "seed": 20261219,
+        "run_prefix": "release-series-r002-s20261219",
+        "a_action_changed": true,
+        "a_grades_independent": true,
+        "b_error_corrected": true,
+        "c_transfer_correct": true
+      }
+    ],
+    "summary": {
+      "a_action_changed": {
+        "successes": 3,
+        "total": 3,
+        "rate": 1.0,
+        "wilson_95": [
+          0.438494,
+          1.0
+        ]
+      },
+      "a_independent_grading": {
+        "successes": 3,
+        "total": 3,
+        "rate": 1.0,
+        "wilson_95": [
+          0.438494,
+          1.0
+        ]
+      },
+      "b_error_corrected": {
+        "successes": 3,
+        "total": 3,
+        "rate": 1.0,
+        "wilson_95": [
+          0.438494,
+          1.0
+        ]
+      },
+      "c_transfer_correct": {
+        "successes": 3,
+        "total": 3,
+        "rate": 1.0,
+        "wilson_95": [
+          0.438494,
+          1.0
+        ]
+      }
+    },
+    "limitations": [
+      "Repeated runs use different student IDs and timestamps but deterministic offline reasoning rules.",
+      "Wilson intervals describe run-to-run stability, not real student generalization."
+    ]
   }
 }

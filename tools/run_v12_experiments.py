@@ -24,6 +24,8 @@ def main(argv=None) -> int:
         help="JSON 与 Markdown 报告输出目录",
     )
     parser.add_argument("--run-id", default="v12")
+    parser.add_argument("--repeats", type=int, default=3)
+    parser.add_argument("--seed", type=int, default=20261217)
     args = parser.parse_args(argv)
     with tempfile.TemporaryDirectory() as tmp:
         store = TyploreStore(Path(tmp) / "experiments.db")
@@ -32,6 +34,8 @@ def main(argv=None) -> int:
                 store,
                 args.output.resolve(),
                 run_id=args.run_id,
+                repeats=args.repeats,
+                seed=args.seed,
             )
         finally:
             store.close()

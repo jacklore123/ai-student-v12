@@ -125,6 +125,19 @@ class V12LearningCoordinator:
                 data_origin=student_answer.data_origin,
                 hints_used=0,
             )
+            if student_answer.model_version:
+                self.store.register_model_version(
+                    model_version=student_answer.model_version,
+                    provider=student_answer.model_provider or "remote",
+                    model_name=student_answer.model_version,
+                    purpose="v12-student-solver",
+                    metadata={
+                        "generation_source": student_answer.generation_source,
+                        "prompt_hash": student_answer.prompt_hash,
+                    },
+                    data_origin="inferred",
+                    timestamp=timestamp,
+                )
             cycle_id = uuid4().hex
             next_action = self.engine.select_next_action(
                 task["student_id"],
@@ -163,7 +176,9 @@ class V12LearningCoordinator:
                 "next_decision_id": decision["decision_id"],
                 "data_origins": {
                     "student_answer": student_answer.data_origin,
-                    "student_solver": "simulated",
+                    "student_solver": student_answer.generation_source,
+                    "model_version": student_answer.model_version,
+                    "prompt_hash": student_answer.prompt_hash,
                     "evaluator": "inferred_rule",
                     "assessment_record": student_answer.data_origin,
                 },

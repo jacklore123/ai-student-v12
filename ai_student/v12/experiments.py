@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 from typing import Any, Dict, List
 
@@ -272,18 +273,105 @@ def _write_json(path: Path, value: Any) -> None:
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def _wilson_interval(successes: int, total: int, z: float = 1.96) -> List[float]:
+    if total <= 0:
+        return [0.0, 0.0]
+    p = successes / total
+    denominator = 1.0 + z * z / total
+    center = (p + z * z / (2.0 * total)) / denominator
+    margin = (
+        z
+        * math.sqrt(p * (1.0 - p) / total + z * z / (4.0 * total * total))
+        / denominator
+    )
+    return [round(max(0.0, center - margin), 6), round(min(1.0, center + margin), 6)]
+
+
+def run_repeated_experiments(
+    store: TyploreStore,
+    *,
+    repeats: int = 3,
+    run_id: str = "repeat",
+    seed: int = 20261217,
+) -> Dict[str, Any]:
+    """Repeat A/B/C with deterministic run IDs and summarize outcomes."""
+
+    count = max(1, int(repeats))
+    records = []
+    for index in range(count):
+        prefix = f"{run_id}-r{index:03d}-s{seed + index}"
+        a = run_feedback_experiment(store, run_id=prefix + "-a")
+        b = run_correction_experiment(store, run_id=prefix + "-b")
+        c = run_transfer_experiment(store, run_id=prefix + "-c")
+        records.append({
+            "repeat": index,
+            "seed": seed + index,
+            "run_prefix": prefix,
+            "a_action_changed": (
+                a["comparison"]["A_next_action"]
+                != a["comparison"]["B_next_action"]
+            ),
+            "a_grades_independent": a["comparison"]["B_grade"] == "incorrect",
+            "b_error_corrected": b["error_corrected"],
+            "c_transfer_correct": c["transfer_outcome"] == "correct",
+        })
+
+    def summary(key: str) -> Dict[str, Any]:
+        successes = sum(1 for item in records if item[key])
+        return {
+            "successes": successes,
+            "total": count,
+            "rate": round(successes / count, 6),
+            "wilson_95": _wilson_interval(successes, count),
+        }
+
+    return {
+        "data_origin": "simulated",
+        "repeats": count,
+        "seed_start": seed,
+        "records": records,
+        "summary": {
+            "a_action_changed": summary("a_action_changed"),
+            "a_independent_grading": summary("a_grades_independent"),
+            "b_error_corrected": summary("b_error_corrected"),
+            "c_transfer_correct": summary("c_transfer_correct"),
+        },
+        "limitations": [
+            "Repeated runs use different student IDs and timestamps but deterministic offline reasoning rules.",
+            "Wilson intervals describe run-to-run stability, not real student generalization.",
+        ],
+    }
+
+
 def write_v12_experiment_reports(
     store: TyploreStore,
     output_dir: Path,
     *,
     run_id: str = "v12",
+    repeats: int = 1,
+    seed: int = 20261217,
 ) -> Dict[str, str]:
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     a = run_feedback_experiment(store, run_id=run_id + "-a")
     b = run_correction_experiment(store, run_id=run_id + "-b")
     c = run_transfer_experiment(store, run_id=run_id + "-c")
-    payload = {"experiment_a": a, "experiment_b": b, "experiment_c": c}
+    repeated = (
+        run_repeated_experiments(
+            store,
+            repeats=repeats,
+            run_id=run_id + "-series",
+            seed=seed,
+        )
+        if repeats > 1
+        else None
+    )
+    payload = {
+        "experiment_a": a,
+        "experiment_b": b,
+        "experiment_c": c,
+        "repeated_runs": repeated,
+    }
     json_path = output_dir / "v12_first_phase_experiments.json"
     _write_json(json_path, payload)
     md_path = output_dir / "v12_first_phase_experiment_report.md"
@@ -314,6 +402,16 @@ def write_v12_experiment_reports(
         f"- 迁移新题：{c['transfer_question_id']} → {c['transfer_outcome']}",
         f"- 新题 ID 不同：{c['new_question_not_same_id']}",
         f"- 新题情境不同：{c['new_scenario_not_same_prompt']}",
+        "",
+        "## 重复性",
+        "",
+        (
+            f"- 重复 {repeated['repeats']} 次；A 行动差异率 {repeated['summary']['a_action_changed']['rate']:.3f}，"
+            f"B 纠错率 {repeated['summary']['b_error_corrected']['rate']:.3f}，"
+            f"C 迁移正确率 {repeated['summary']['c_transfer_correct']['rate']:.3f}。"
+            if repeated
+            else "- 本次运行单次实验；可使用 --repeats 进行重复性检查。"
+        ),
         "",
         "## 结论边界",
         "",

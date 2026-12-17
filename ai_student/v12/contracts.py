@@ -82,6 +82,10 @@ class StudentAnswerDraft:
     strategy: str
     confidence: float
     data_origin: str = "simulated"
+    generation_source: str = "program_simulated"
+    model_version: Optional[str] = None
+    model_provider: Optional[str] = None
+    prompt_hash: Optional[str] = None
     submitted_at: str = field(default_factory=utc_now)
 
     def to_dict(self) -> Dict[str, Any]:
@@ -99,6 +103,12 @@ class StudentAnswerDraft:
             strategy=str(value.get("strategy") or ""),
             confidence=float(value.get("confidence", 0.0)),
             data_origin=str(value.get("data_origin") or "simulated"),
+            generation_source=str(
+                value.get("generation_source") or "program_simulated"
+            ),
+            model_version=value.get("model_version"),
+            model_provider=value.get("model_provider"),
+            prompt_hash=value.get("prompt_hash"),
             submitted_at=str(value.get("submitted_at") or utc_now()),
         )
 
